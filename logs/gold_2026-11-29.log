@@ -49,3 +49,8 @@
 2026-11-30 00:30:00 ET  INFO    Status | broker Mon 08:30 20261130 | phase trade | price 335.30 (overnight, spread 0.18%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101349
 2026-11-30 00:45:04 ET  INFO    Status | broker Mon 08:45 20261130 | phase trade | price 334.35 (overnight, spread 0.19%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101581
 2026-11-30 01:00:03 ET  INFO    Status | broker Mon 09:00 20261130 | phase trade | price 335.49 (overnight, spread 0.16%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101477
+2026-11-30 01:02:04 ET  INFO    Log uploaded to GitHub.
+2026-11-30 01:15:02 ET  INFO    Status | broker Mon 09:15 20261130 | phase trade | price 335.98 (overnight, spread 0.18%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101310
+2026-11-30 01:30:01 ET  INFO    Status | broker Mon 09:30 20261130 | phase trade | price 335.75 (overnight, spread 0.07%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101388
+2026-11-30 01:45:00 ET  INFO    Status | broker Mon 09:45 20261130 | phase trade | price 334.88 (overnight, spread 0.16%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101462
+2026-11-30 02:00:04 ET  INFO    Status | broker Mon 10:00 20261130 | phase trade | price 335.19 (overnight, spread 0.22%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101426
