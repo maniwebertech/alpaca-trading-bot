@@ -29,3 +29,8 @@
 2026-11-29 22:45:03 ET  INFO    Status | broker Mon 06:45 20261130 | phase range | price 335.38 (overnight, spread 0.07%) | range building 334.96-339.16 (live) | pos 0 | waiting | equity 101432
 2026-11-29 23:00:03 ET  INFO    RANGE 20261130: high 339.22  low 334.96  width 4.26 (1.27%) | long above 339.22 (SL 335.83), short below 334.96 (SL 338.31)
 2026-11-29 23:00:03 ET  INFO    Status | broker Mon 07:00 20261130 | phase trade | price 335.41 (overnight, spread 0.06%) | range 334.96-339.22 | pos 0 | waiting | equity 101432
+2026-11-29 23:02:03 ET  INFO    Log uploaded to GitHub.
+2026-11-29 23:15:00 ET  INFO    Status | broker Mon 07:15 20261130 | phase trade | price 336.38 (overnight, spread 0.16%) | range 334.96-339.22 | pos 0 | waiting | equity 101432
+2026-11-29 23:30:00 ET  INFO    Status | broker Mon 07:30 20261130 | phase trade | price 336.14 (overnight, spread 0.07%) | range 334.96-339.22 | pos 0 | waiting | equity 101432
+2026-11-29 23:45:01 ET  INFO    Status | broker Mon 07:45 20261130 | phase trade | price 336.74 (overnight, spread 0.14%) | range 334.96-339.22 | pos 0 | waiting | equity 101432
+2026-11-29 23:50:35 ET  INFO    === Run finished (position 0). The next run takes over. ===
