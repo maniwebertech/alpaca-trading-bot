@@ -42,3 +42,10 @@
 2026-11-29 23:51:30 ET  INFO    RANGE 20261130: high 339.22  low 335.28  width 3.94 (1.18%) | long above 339.22 (SL 335.83), short below 335.28 (SL 338.63)
 2026-11-29 23:51:30 ET  INFO    Status | broker Mon 07:51 20261130 | phase trade | price 336.25 (overnight, spread 0.01%) | range 335.28-339.22 | pos 0 | waiting | equity 101432
 2026-11-30 00:00:02 ET  INFO    Status | broker Mon 08:00 20261130 | phase trade | price 336.80 (overnight, spread 0.10%) | range 335.28-339.22 | pos 0 | waiting | equity 101432
+2026-11-30 00:02:03 ET  INFO    Log uploaded to GitHub.
+2026-11-30 00:15:01 ET  INFO    Status | broker Mon 08:15 20261130 | phase trade | price 336.12 (overnight, spread 0.08%) | range 335.28-339.22 | pos 0 | waiting | equity 101432
+2026-11-30 00:20:48 ET  INFO    BREAKOUT SHORT: price 335.15 (bid 335.13 / ask 335.18, overnight) crossed 335.28 | 149 shares, limit 334.12 | planned risk $499 (0.49% of equity 101432)
+2026-11-30 00:20:48 ET  INFO    FILLED SHORT 149 GLD @ 335.20 (breakout level 335.28, diff -0.08) | STOP 338.55 | risk $499
+2026-11-30 00:30:00 ET  INFO    Status | broker Mon 08:30 20261130 | phase trade | price 335.30 (overnight, spread 0.18%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101349
+2026-11-30 00:45:04 ET  INFO    Status | broker Mon 08:45 20261130 | phase trade | price 334.35 (overnight, spread 0.19%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101581
+2026-11-30 01:00:03 ET  INFO    Status | broker Mon 09:00 20261130 | phase trade | price 335.49 (overnight, spread 0.16%) | range 335.28-339.22 | pos -149 stop 338.55 | done today | equity 101477
