@@ -37,3 +37,9 @@
 2026-12-01 10:00:37 ET  WARNING Exit market not filled in 20 s (partially_filled, filled 126). Retrying with a new price.
 2026-12-01 10:00:42 ET  INFO    STOP HIT: price 328.54 (iex) vs stop 330.28
 2026-12-01 10:00:50 ET  INFO    CLOSED 6 GLD @ 333.32 (stop loss, market)
+2026-12-01 10:02:03 ET  WARNING Log upload step git push failed: To https://github.com/maniwebertech/alpaca-trading-bot
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 1beb385600e56aa76960cd3c3bf47160d88f45c9 but expected 08ef05f18008aed
+2026-12-01 10:15:02 ET  INFO    Status | broker Tue 18:15 20261201 | phase trade | price 331.75 (iex, spread 0.12%) | range - | pos 0 | done today | equity 101852
+2026-12-01 10:30:02 ET  INFO    Status | broker Tue 18:30 20261201 | phase trade | price 330.75 (iex, spread 0.46%) | range - | pos 0 | done today | equity 101852
+2026-12-01 10:45:03 ET  INFO    Status | broker Tue 18:45 20261201 | phase trade | price 330.62 (iex, spread 0.03%) | range - | pos 0 | done today | equity 101852
+2026-12-01 10:51:17 ET  INFO    === Run finished (position 0). The next run takes over. ===
