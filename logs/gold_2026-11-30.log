@@ -52,3 +52,8 @@
 2026-11-30 19:30:03 ET  INFO    Status | broker Tue 03:30 20261201 | phase range | price 330.73 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 101823
 2026-11-30 19:45:05 ET  INFO    Status | broker Tue 03:45 20261201 | phase range | price 330.80 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 101823
 2026-11-30 20:00:00 ET  INFO    Status | broker Tue 04:00 20261201 | phase range | price 330.88 (overnight, spread 0.55%) | range - | pos 0 | waiting | equity 101823
+2026-11-30 20:02:06 ET  INFO    Log uploaded to GitHub.
+2026-11-30 20:15:02 ET  INFO    Status | broker Tue 04:15 20261201 | phase range | price 332.02 (overnight, spread 0.04%) | range building 330.43-332.53 (live) | pos 0 | waiting | equity 101823
+2026-11-30 20:30:02 ET  INFO    Status | broker Tue 04:30 20261201 | phase range | price 329.17 (overnight, spread 0.06%) | range building 329.12-332.53 (live) | pos 0 | waiting | equity 101823
+2026-11-30 20:45:02 ET  INFO    Status | broker Tue 04:45 20261201 | phase range | price 330.26 (overnight, spread 0.05%) | range building 329.11-332.53 (live) | pos 0 | waiting | equity 101823
+2026-11-30 21:00:03 ET  INFO    Status | broker Tue 05:00 20261201 | phase range | price 329.19 (overnight, spread 0.03%) | range building 328.77-332.53 (live) | pos 0 | waiting | equity 101823
