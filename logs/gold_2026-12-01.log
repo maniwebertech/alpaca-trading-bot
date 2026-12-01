@@ -25,3 +25,15 @@
 2026-12-01 08:30:02 ET  INFO    Status | broker Tue 16:30 20261201 | phase trade | price 335.77 (delayed_sip-delayed, spread 0.00%) | range - | pos 149 stop 330.28 | done today | equity 101985
 2026-12-01 08:45:04 ET  INFO    Status | broker Tue 16:45 20261201 | phase trade | price 334.72 (delayed_sip-delayed, spread 0.00%) | range - | pos 149 stop 330.28 | done today | equity 101877
 2026-12-01 09:00:00 ET  INFO    Status | broker Tue 17:00 20261201 | phase trade | price 334.00 (delayed_sip-delayed, spread 0.00%) | range - | pos 149 stop 330.28 | done today | equity 101860
+2026-12-01 09:15:03 ET  INFO    Status | broker Tue 17:15 20261201 | phase trade | price 333.88 (delayed_sip-delayed, spread 0.00%) | range - | pos 149 stop 330.28 | done today | equity 101760
+2026-12-01 09:30:06 ET  INFO    Status | broker Tue 17:30 20261201 | phase trade | price 333.19 (iex, spread 0.02%) | range - | pos 149 stop 330.28 | done today | equity 101763
+2026-12-01 09:30:47 ET  INFO    STOP HIT: price 328.06 (iex) vs stop 330.28
+2026-12-01 09:31:09 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-01 09:36:22 ET  INFO    STOP HIT: price 327.69 (iex) vs stop 330.28
+2026-12-01 09:36:44 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-01 09:45:01 ET  INFO    Status | broker Tue 17:45 20261201 | phase trade | price 332.97 (iex, spread 0.06%) | range - | pos 149 stop 330.28 | done today | equity 101712
+2026-12-01 10:00:02 ET  INFO    Status | broker Tue 18:00 20261201 | phase trade | price 338.64 (iex, spread 2.65%) | range - | pos 149 stop 330.28 | done today | equity 101915
+2026-12-01 10:00:13 ET  INFO    STOP HIT: price 328.76 (iex) vs stop 330.28
+2026-12-01 10:00:37 ET  WARNING Exit market not filled in 20 s (partially_filled, filled 126). Retrying with a new price.
+2026-12-01 10:00:42 ET  INFO    STOP HIT: price 328.54 (iex) vs stop 330.28
+2026-12-01 10:00:50 ET  INFO    CLOSED 6 GLD @ 333.32 (stop loss, market)
