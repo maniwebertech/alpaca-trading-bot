@@ -26,3 +26,17 @@
 2026-12-02 08:30:02 ET  INFO    Status | broker Wed 16:30 20261202 | phase trade | price 332.99 (delayed_sip-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
 2026-12-02 08:45:01 ET  INFO    Status | broker Wed 16:45 20261202 | phase trade | price 334.19 (delayed_sip-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
 2026-12-02 09:00:01 ET  INFO    Status | broker Wed 17:00 20261202 | phase trade | price 337.00 (delayed_sip-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
+2026-12-02 09:02:04 ET  WARNING Log upload step git push failed: To https://github.com/maniwebertech/alpaca-trading-bot
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at fc4915be9d85e2c0a6cc03fed77ad152cb6e87a3 but expected 47242ebd9bd2f05
+2026-12-02 09:15:02 ET  INFO    Status | broker Wed 17:15 20261202 | phase trade | price 335.33 (delayed_sip-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
+2026-12-02 09:20:02 ET  INFO    Spread 6.02% > 0.50%: waiting for a tighter market before any entry.
+2026-12-02 09:30:03 ET  INFO    Status | broker Wed 17:30 20261202 | phase trade | price 338.98 (iex, spread 2.96%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
+2026-12-02 09:30:24 ET  INFO    BREAKOUT LONG: price 334.12 (bid 334.08 / ask 334.16, iex) crossed 332.70 | 150 shares, limit 335.16 | planned risk $499 (0.49% of equity 101851)
+2026-12-02 09:30:46 ET  WARNING Entry limit 335.16 did not fill in 20 s (try 1/3).
+2026-12-02 09:30:51 ET  INFO    BREAKOUT LONG: price 333.97 (bid 333.93 / ask 334.01, iex) crossed 332.70 | 150 shares, limit 335.01 | planned risk $499 (0.49% of equity 101851)
+2026-12-02 09:31:13 ET  WARNING Entry limit 335.01 did not fill in 20 s (try 2/3).
+2026-12-02 09:31:24 ET  INFO    BREAKOUT LONG: price 333.99 (bid 333.96 / ask 334.02, iex) crossed 332.70 | 150 shares, limit 335.02 | planned risk $499 (0.49% of equity 101851)
+2026-12-02 09:31:46 ET  WARNING Entry limit 335.02 did not fill in 20 s (try 3/3).
+2026-12-02 09:31:46 ET  WARNING Giving up today's breakout.
+2026-12-02 09:45:01 ET  INFO    Status | broker Wed 17:45 20261202 | phase trade | price 329.19 (iex, spread 3.22%) | range 327.24-332.70 | pos 0 | done today | equity 101851
+2026-12-02 10:00:03 ET  INFO    Status | broker Wed 18:00 20261202 | phase trade | price 335.19 (iex, spread 0.10%) | range 327.24-332.70 | pos 0 | done today | equity 101851
