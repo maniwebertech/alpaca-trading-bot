@@ -40,3 +40,4 @@
 2026-12-02 09:31:46 ET  WARNING Giving up today's breakout.
 2026-12-02 09:45:01 ET  INFO    Status | broker Wed 17:45 20261202 | phase trade | price 329.19 (iex, spread 3.22%) | range 327.24-332.70 | pos 0 | done today | equity 101851
 2026-12-02 10:00:03 ET  INFO    Status | broker Wed 18:00 20261202 | phase trade | price 335.19 (iex, spread 0.10%) | range 327.24-332.70 | pos 0 | done today | equity 101851
+2026-12-02 10:12:19 ET  INFO    === Run finished (position 0). The next run takes over. ===
