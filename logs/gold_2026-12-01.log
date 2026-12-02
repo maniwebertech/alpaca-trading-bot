@@ -114,3 +114,6 @@
 2026-12-02 03:30:01 ET  INFO    Status | broker Wed 11:30 20261202 | phase trade | price 331.96 (overnight, spread 0.04%) | range 327.24-332.70 | pos 0 | waiting | equity 101852
 2026-12-02 03:45:01 ET  INFO    Status | broker Wed 11:45 20261202 | phase trade | price 332.02 (overnight, spread 0.05%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
 2026-12-02 04:00:01 ET  INFO    Status | broker Wed 12:00 20261202 | phase trade | price 331.41 (overnight-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
+2026-12-02 04:02:05 ET  INFO    Log uploaded to GitHub.
+2026-12-02 04:15:00 ET  INFO    Status | broker Wed 12:15 20261202 | phase trade | price 331.59 (overnight-delayed, spread 0.00%) | range 327.24-332.70 | pos 0 | waiting | equity 101851
+2026-12-02 04:22:16 ET  INFO    === Run finished (position 0). The next run takes over. ===
