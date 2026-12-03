@@ -1,0 +1,10 @@
+2026-12-03 03:42:29 ET  INFO    Lock taken by 47068892550 (heartbeat every 30 s, takeover after 90 s).
+2026-12-03 03:42:30 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101491 | for 5.83 h ===
+2026-12-03 03:42:30 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-03 03:42:30 ET  INFO    Prop | phase1 | day start equity 101851 | bot daily stop at 100351 (firm 98851) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-03 03:42:30 ET  INFO    Broker day 20261203 | range Wed 16:00-Wed 23:00 ET | trading until Thu 12:00 ET | already traded today
+2026-12-03 03:42:31 ET  INFO    Open position 148 GLD @ 336.89 found | stop 333.52
+2026-12-03 03:42:31 ET  INFO    Status | broker Thu 11:42 20261203 | phase trade | price 334.65 (overnight, spread 0.04%) | range - | pos 148 stop 333.52 | done today | equity 101491
+2026-12-03 03:45:01 ET  INFO    Status | broker Thu 11:45 20261203 | phase trade | price 335.02 (overnight, spread 0.03%) | range - | pos 148 stop 333.52 | done today | equity 101491
+2026-12-03 04:00:02 ET  WARNING Only 15-min delayed prices right now (overnight-delayed): the stop is watched late.
+2026-12-03 04:00:02 ET  INFO    Status | broker Thu 12:00 20261203 | phase trade | price 334.93 (overnight-delayed, spread 0.00%) | range - | pos 148 stop 333.52 | done today | equity 101977
