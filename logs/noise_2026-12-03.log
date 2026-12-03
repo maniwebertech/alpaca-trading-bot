@@ -13,3 +13,18 @@
 2026-12-03 10:00:20 ET  INFO    Bar 09:55 close=668.13 | band 669.56 / 661.18 | VWAP 666.05 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546 | CHECK
 2026-12-03 10:00:20 ET  INFO    Check 10:00: no signal.
 2026-12-03 10:02:00 ET  INFO    HOURLY REPORT | equity 101546 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-03 10:05:22 ET  INFO    Bar 10:00 close=667.48 | band 669.64 / 661.10 | VWAP 666.23 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:10:23 ET  INFO    Bar 10:05 close=667.93 | band 669.59 / 661.14 | VWAP 666.29 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:15:20 ET  INFO    Bar 10:10 close=666.90 | band 669.53 / 661.21 | VWAP 666.36 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:20:20 ET  INFO    Bar 10:15 close=669.17 | band 670.42 / 660.32 | VWAP 666.51 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:25:20 ET  INFO    Bar 10:20 close=667.59 | band 670.88 / 659.86 | VWAP 666.69 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:30:21 ET  INFO    Bar 10:25 close=669.09 | band 670.97 / 659.77 | VWAP 666.86 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546 | CHECK
+2026-12-03 10:30:21 ET  INFO    Check 10:30: no signal.
+2026-12-03 10:35:21 ET  INFO    Bar 10:30 close=669.97 | band 671.20 / 659.54 | VWAP 667.06 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:40:21 ET  INFO    Bar 10:35 close=668.18 | band 671.79 / 658.95 | VWAP 667.15 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:45:23 ET  INFO    Bar 10:40 close=669.49 | band 672.54 / 658.21 | VWAP 667.24 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:50:20 ET  INFO    Bar 10:45 close=668.81 | band 672.66 / 658.09 | VWAP 667.30 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 10:55:20 ET  INFO    Bar 10:50 close=670.12 | band 672.83 / 657.91 | VWAP 667.38 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546
+2026-12-03 11:00:20 ET  INFO    Bar 10:55 close=671.19 | band 672.24 / 658.51 | VWAP 667.73 | 20d SMA 660.50 | pos 0 | day P&L +0 | equity 101546 | CHECK
+2026-12-03 11:00:20 ET  INFO    Check 11:00: no signal.
+2026-12-03 11:02:00 ET  INFO    HOURLY REPORT | equity 101546 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
