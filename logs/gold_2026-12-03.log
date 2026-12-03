@@ -38,3 +38,14 @@
 2026-12-03 09:15:03 ET  INFO    Status | broker Thu 17:15 20261203 | phase trade | price 343.33 (delayed_sip-delayed, spread 0.00%) | range - | pos 148 stop 333.52 | done today | equity 102705
 2026-12-03 09:30:06 ET  INFO    Status | broker Thu 17:30 20261203 | phase trade | price 338.31 (iex, spread 3.17%) | range - | pos 148 stop 333.52 | done today | equity 102848
 2026-12-03 09:32:21 ET  INFO    === Run finished (position 148). The next run takes over. ===
+2026-12-03 15:22:32 ET  INFO    Lock taken by 47195172097 (heartbeat every 30 s, takeover after 90 s).
+2026-12-03 15:22:32 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 102672 | for 5.83 h ===
+2026-12-03 15:22:32 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-03 15:22:32 ET  INFO    Prop | phase1 | day start equity 101851 | bot daily stop at 100351 (firm 98851) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-03 15:22:32 ET  INFO    Broker day 20261203 | range Wed 16:00-Wed 23:00 ET | trading until Thu 12:00 ET | already traded today
+2026-12-03 15:22:32 ET  INFO    Status | broker Thu 23:22 20261203 | phase closed | price 343.96 (iex, spread 0.87%) | range - | pos 0 | done today | equity 102672
+2026-12-03 15:30:04 ET  INFO    Status | broker Thu 23:30 20261203 | phase closed | price 343.40 (iex, spread 0.02%) | range - | pos 0 | done today | equity 102672
+2026-12-03 15:45:00 ET  INFO    Status | broker Thu 23:45 20261203 | phase closed | price 342.97 (iex, spread 0.29%) | range - | pos 0 | done today | equity 102672
+2026-12-03 16:00:03 ET  INFO    Prop | phase1 | day start equity 102672 | bot daily stop at 101172 (firm 99672) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-03 16:00:03 ET  INFO    Broker day 20261204 | range Thu 16:00-Thu 23:00 ET | trading until Fri 12:00 ET
+2026-12-03 16:00:03 ET  INFO    Status | broker Fri 00:00 20261204 | phase range | price 343.43 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 102672
