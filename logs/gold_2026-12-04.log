@@ -50,3 +50,7 @@
 2026-12-04 16:00:00 ET  INFO    Prop | phase1 | day start equity 102318 | bot daily stop at 100818 (firm 99318) | bot halts below 92000 (firm 90000) | target 108000
 2026-12-04 16:00:00 ET  INFO    Broker day 20261205 | range Fri 16:00-Fri 23:00 ET | trading until Sat 12:00 ET
 2026-12-04 16:00:00 ET  INFO    Status | broker Sat 00:00 20261205 | phase range | price 343.92 (iex, spread 5.98%) | range - | pos 0 | waiting | equity 102318
+2026-12-04 16:15:04 ET  INFO    Status | broker Sat 00:15 20261205 | phase range | price 346.91 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 102318
+2026-12-04 16:30:01 ET  INFO    Status | broker Sat 00:30 20261205 | phase range | price 346.64 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 102318
+2026-12-04 16:45:03 ET  INFO    Status | broker Sat 00:45 20261205 | phase range | price 346.62 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 102318
+2026-12-04 17:00:04 ET  INFO    Weekend: New York closed (Fri 17:00 ET). Bot restarts at the Asian open, Sunday 18:00 ET.
