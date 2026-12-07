@@ -29,3 +29,20 @@
 2026-12-07 11:00:23 ET  INFO    Bar 10:55 close=644.43 | band 659.66 / 641.77 | VWAP 645.53 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809 | CHECK
 2026-12-07 11:00:23 ET  INFO    Check 11:00: no signal.
 2026-12-07 11:02:04 ET  INFO    HOURLY REPORT | equity 101809 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-07 11:02:05 ET  WARNING Log upload step git push failed: To https://github.com/maniwebertech/alpaca-trading-bot
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at cd25d6a47d7dd54c6a978a268d610b6624bbdaaf but expected d805cc9b58c4760
+2026-12-07 11:05:21 ET  INFO    Bar 11:00 close=644.08 | band 660.07 / 641.36 | VWAP 645.50 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:10:23 ET  INFO    Bar 11:05 close=645.03 | band 659.98 / 641.45 | VWAP 645.48 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:15:24 ET  INFO    Bar 11:10 close=644.16 | band 660.05 / 641.38 | VWAP 645.46 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:20:21 ET  INFO    Bar 11:15 close=644.22 | band 660.19 / 641.24 | VWAP 645.44 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:25:22 ET  INFO    Bar 11:20 close=643.65 | band 659.67 / 641.75 | VWAP 645.41 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:30:24 ET  INFO    Bar 11:25 close=642.66 | band 659.71 / 641.71 | VWAP 645.35 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809 | CHECK
+2026-12-07 11:30:24 ET  INFO    Check 11:30: no signal.
+2026-12-07 11:35:20 ET  INFO    Bar 11:30 close=643.38 | band 660.13 / 641.29 | VWAP 645.29 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:40:22 ET  INFO    Bar 11:35 close=642.63 | band 660.29 / 641.14 | VWAP 645.25 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:45:23 ET  INFO    Bar 11:40 close=643.22 | band 660.62 / 640.81 | VWAP 645.21 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:50:25 ET  INFO    Bar 11:45 close=643.81 | band 660.60 / 640.83 | VWAP 645.18 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 11:55:21 ET  INFO    Bar 11:50 close=644.72 | band 661.14 / 640.30 | VWAP 645.17 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809
+2026-12-07 12:00:22 ET  INFO    Bar 11:55 close=644.18 | band 660.36 / 641.07 | VWAP 645.16 | 20d SMA 659.84 | pos 0 | day P&L +0 | equity 101809 | CHECK
+2026-12-07 12:00:22 ET  INFO    Check 12:00: no signal.
+2026-12-07 12:02:03 ET  INFO    HOURLY REPORT | equity 101809 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
