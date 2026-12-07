@@ -13,3 +13,8 @@
 2026-12-06 19:30:00 ET  INFO    Status | broker Mon 03:30 20261207 | phase range | price no data | range - | pos 0 | waiting | equity 102317
 2026-12-06 19:45:02 ET  INFO    Status | broker Mon 03:45 20261207 | phase range | price no data | range - | pos 0 | waiting | equity 102317
 2026-12-06 20:00:04 ET  INFO    Status | broker Mon 04:00 20261207 | phase range | price 347.56 (overnight, spread 0.09%) | range building 347.56-347.56 (live) | pos 0 | waiting | equity 102317
+2026-12-06 20:02:05 ET  INFO    Log uploaded to GitHub.
+2026-12-06 20:15:03 ET  INFO    Status | broker Mon 04:15 20261207 | phase range | price 344.88 (overnight, spread 0.16%) | range building 344.22-348.32 (live) | pos 0 | waiting | equity 102317
+2026-12-06 20:30:04 ET  INFO    Status | broker Mon 04:30 20261207 | phase range | price 346.31 (overnight, spread 0.05%) | range building 344.22-348.32 (live) | pos 0 | waiting | equity 102317
+2026-12-06 20:45:01 ET  INFO    Status | broker Mon 04:45 20261207 | phase range | price 344.23 (overnight, spread 0.02%) | range building 343.79-348.32 (live) | pos 0 | waiting | equity 102317
+2026-12-06 21:00:03 ET  INFO    Status | broker Mon 05:00 20261207 | phase range | price 345.26 (overnight, spread 0.05%) | range building 343.79-348.32 (live) | pos 0 | waiting | equity 102317
