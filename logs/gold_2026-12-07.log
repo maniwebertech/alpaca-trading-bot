@@ -69,3 +69,14 @@
 2026-12-07 23:00:02 ET  INFO    Status | broker Tue 07:00 20261208 | phase trade | price 347.01 (overnight, spread 0.11%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
 2026-12-07 23:02:02 ET  INFO    Log uploaded to GitHub.
 2026-12-07 23:11:26 ET  INFO    === Run finished (position 0). The next run takes over. ===
+2026-12-07 23:12:32 ET  INFO    Lock taken by 47984698257 (heartbeat every 30 s, takeover after 90 s).
+2026-12-07 23:12:32 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101853 | for 5.83 h ===
+2026-12-07 23:12:32 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-07 23:12:32 ET  INFO    Prop | phase1 | day start equity 101853 | bot daily stop at 100353 (firm 98853) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-07 23:12:32 ET  INFO    Broker day 20261208 | range Mon 16:00-Mon 23:00 ET | trading until Tue 12:00 ET
+2026-12-07 23:12:32 ET  INFO    RANGE 20261208: high 353.41  low 344.55  width 8.86 (2.57%) | long above 353.41 (SL 349.88), short below 344.55 (SL 348.00)
+2026-12-07 23:12:32 ET  INFO    Status | broker Tue 07:12 20261208 | phase trade | price 346.06 (overnight, spread 0.12%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
+2026-12-07 23:15:02 ET  INFO    Status | broker Tue 07:15 20261208 | phase trade | price 346.24 (overnight, spread 0.06%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
+2026-12-07 23:30:01 ET  INFO    Status | broker Tue 07:30 20261208 | phase trade | price 345.65 (overnight, spread 0.17%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
+2026-12-07 23:45:00 ET  INFO    Status | broker Tue 07:45 20261208 | phase trade | price 345.79 (overnight, spread 0.16%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
+2026-12-08 00:00:04 ET  INFO    Status | broker Tue 08:00 20261208 | phase trade | price 345.92 (overnight, spread 0.09%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
