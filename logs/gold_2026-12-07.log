@@ -67,3 +67,5 @@
 2026-12-07 22:45:03 ET  INFO    Status | broker Tue 06:45 20261208 | phase range | price 346.95 (overnight, spread 0.04%) | range building 344.74-347.60 (live) | pos 0 | waiting | equity 101853
 2026-12-07 23:00:02 ET  INFO    RANGE 20261208: high 353.41  low 344.55  width 8.86 (2.57%) | long above 353.41 (SL 349.88), short below 344.55 (SL 348.00)
 2026-12-07 23:00:02 ET  INFO    Status | broker Tue 07:00 20261208 | phase trade | price 347.01 (overnight, spread 0.11%) | range 344.55-353.41 | pos 0 | waiting | equity 101853
+2026-12-07 23:02:02 ET  INFO    Log uploaded to GitHub.
+2026-12-07 23:11:26 ET  INFO    === Run finished (position 0). The next run takes over. ===
