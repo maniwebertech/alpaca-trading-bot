@@ -28,3 +28,9 @@
 2026-12-10 07:30:02 ET  INFO    Status | broker Thu 15:30 20261210 | phase trade | price 345.78 (delayed_sip-delayed, spread 0.00%) | range - | pos -145 stop 347.37 | done today | equity 101434
 2026-12-10 07:45:00 ET  INFO    Status | broker Thu 15:45 20261210 | phase trade | price 346.82 (delayed_sip-delayed, spread 0.00%) | range - | pos -145 stop 347.37 | done today | equity 101511
 2026-12-10 08:00:03 ET  INFO    Status | broker Thu 16:00 20261210 | phase trade | price 346.26 (delayed_sip-delayed, spread 0.00%) | range - | pos -145 stop 347.37 | done today | equity 101592
+2026-12-10 08:15:03 ET  INFO    Status | broker Thu 16:15 20261210 | phase trade | price 345.70 (delayed_sip-delayed, spread 0.00%) | range - | pos -145 stop 347.37 | done today | equity 101432
+2026-12-10 08:30:01 ET  INFO    Status | broker Thu 16:30 20261210 | phase trade | price 346.78 (delayed_sip-delayed, spread 0.00%) | range - | pos -145 stop 347.37 | done today | equity 101258
+2026-12-10 08:32:17 ET  INFO    STOP HIT: price 347.38 (delayed_sip-delayed) vs stop 347.37
+2026-12-10 08:32:23 ET  INFO    CLOSED 145 GLD @ 346.01 (stop loss, limit 350.51)
+2026-12-10 08:45:05 ET  INFO    Status | broker Thu 16:45 20261210 | phase trade | price 350.57 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | done today | equity 101547
+2026-12-10 09:00:03 ET  INFO    Status | broker Thu 17:00 20261210 | phase trade | price 346.57 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | done today | equity 101547
