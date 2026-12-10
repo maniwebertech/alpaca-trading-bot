@@ -38,3 +38,14 @@
 2026-12-10 09:15:02 ET  INFO    Status | broker Thu 17:15 20261210 | phase trade | price 346.35 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | done today | equity 101547
 2026-12-10 09:30:01 ET  INFO    Status | broker Thu 17:30 20261210 | phase trade | price 346.88 (iex, spread 0.06%) | range - | pos 0 | done today | equity 101547
 2026-12-10 09:32:16 ET  INFO    === Run finished (position 0). The next run takes over. ===
+2026-12-10 15:22:32 ET  INFO    Lock taken by 48639088781 (heartbeat every 30 s, takeover after 90 s).
+2026-12-10 15:22:32 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101547 | for 5.83 h ===
+2026-12-10 15:22:32 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-10 15:22:32 ET  INFO    Prop | phase1 | day start equity 101849 | bot daily stop at 100349 (firm 98849) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-10 15:22:32 ET  INFO    Broker day 20261210 | range Wed 16:00-Wed 23:00 ET | trading until Thu 12:00 ET | already traded today
+2026-12-10 15:22:32 ET  INFO    Status | broker Thu 23:22 20261210 | phase closed | price 338.69 (iex, spread 3.46%) | range - | pos 0 | done today | equity 101547
+2026-12-10 15:30:04 ET  INFO    Status | broker Thu 23:30 20261210 | phase closed | price 338.69 (iex, spread 3.46%) | range - | pos 0 | done today | equity 101547
+2026-12-10 15:45:05 ET  INFO    Status | broker Thu 23:45 20261210 | phase closed | price 338.72 (iex, spread 0.01%) | range - | pos 0 | done today | equity 101547
+2026-12-10 16:00:04 ET  INFO    Prop | phase1 | day start equity 101547 | bot daily stop at 100047 (firm 98547) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-10 16:00:04 ET  INFO    Broker day 20261211 | range Thu 16:00-Thu 23:00 ET | trading until Fri 12:00 ET
+2026-12-10 16:00:04 ET  INFO    Status | broker Fri 00:00 20261211 | phase range | price 339.88 (iex, spread 6.15%) | range - | pos 0 | waiting | equity 101547
