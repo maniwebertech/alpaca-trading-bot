@@ -97,3 +97,16 @@
 2026-12-11 15:00:24 ET  INFO    Bar 14:55 close=641.09 | band 642.30 / 623.72 | VWAP 639.61 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937 | CHECK
 2026-12-11 15:00:24 ET  INFO    Check 15:00: no signal.
 2026-12-11 15:02:04 ET  INFO    HOURLY REPORT | equity 102937 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-11 15:05:22 ET  INFO    Bar 15:00 close=640.46 | band 642.84 / 623.19 | VWAP 639.63 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:10:23 ET  INFO    Bar 15:05 close=640.36 | band 642.59 / 623.43 | VWAP 639.64 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:15:25 ET  INFO    Bar 15:10 close=639.20 | band 642.47 / 623.55 | VWAP 639.64 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:20:21 ET  INFO    Bar 15:15 close=639.95 | band 642.29 / 623.73 | VWAP 639.64 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:25:22 ET  INFO    Bar 15:20 close=639.62 | band 642.69 / 623.33 | VWAP 639.64 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:30:24 ET  INFO    Bar 15:25 close=639.04 | band 642.60 / 623.42 | VWAP 639.63 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937 | CHECK
+2026-12-11 15:30:24 ET  INFO    Check 15:30: no signal.
+2026-12-11 15:35:20 ET  INFO    Bar 15:30 close=640.38 | band 642.70 / 623.33 | VWAP 639.64 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:40:22 ET  INFO    Bar 15:35 close=641.06 | band 642.25 / 623.77 | VWAP 639.66 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:45:23 ET  INFO    Bar 15:40 close=640.92 | band 642.46 / 623.56 | VWAP 639.68 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:50:25 ET  INFO    Bar 15:45 close=640.43 | band 642.05 / 623.97 | VWAP 639.70 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 15:55:21 ET  INFO    Bar 15:50 close=639.82 | band 642.67 / 623.35 | VWAP 639.71 | 20d SMA 653.82 | pos 0 | day P&L +0 | equity 102937
+2026-12-11 16:01:03 ET  INFO    === Session done | day P&L +0 | equity 102937 ===
