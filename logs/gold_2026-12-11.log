@@ -52,3 +52,5 @@
 2026-12-11 16:30:01 ET  INFO    Status | broker Sat 00:30 20261212 | phase range | price 341.30 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 101088
 2026-12-11 16:45:04 ET  INFO    Status | broker Sat 00:45 20261212 | phase range | price 341.51 (delayed_sip-delayed, spread 0.00%) | range - | pos 0 | waiting | equity 101088
 2026-12-11 17:00:05 ET  INFO    Weekend: New York closed (Fri 17:00 ET). Bot restarts at the Asian open, Sunday 18:00 ET.
+2026-12-11 17:00:06 ET  INFO    Log uploaded to GitHub.
+2026-12-11 17:00:06 ET  INFO    === Run finished (position 0). The next run takes over. ===
