@@ -43,3 +43,14 @@
 2026-12-14 12:00:24 ET  INFO    Bar 11:55 close=639.70 | band 645.73 / 636.37 | VWAP 646.38 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937 | CHECK
 2026-12-14 12:00:24 ET  INFO    Check 12:00: no signal.
 2026-12-14 12:02:00 ET  INFO    HOURLY REPORT | equity 102937 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-14 12:05:22 ET  INFO    Bar 12:00 close=639.97 | band 645.69 / 636.41 | VWAP 646.29 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937
+2026-12-14 12:10:22 ET  INFO    Bar 12:05 close=639.12 | band 645.71 / 636.39 | VWAP 646.21 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937
+2026-12-14 12:15:23 ET  INFO    Bar 12:10 close=638.39 | band 645.55 / 636.55 | VWAP 646.02 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937
+2026-12-14 12:20:24 ET  INFO    Bar 12:15 close=636.80 | band 645.92 / 636.18 | VWAP 645.68 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937
+2026-12-14 12:25:24 ET  INFO    Bar 12:20 close=637.09 | band 645.88 / 636.22 | VWAP 645.29 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937
+2026-12-14 12:30:21 ET  INFO    Bar 12:25 close=635.26 | band 645.89 / 636.21 | VWAP 644.44 | 20d SMA 651.42 | pos 0 | day P&L +0 | equity 102937 | CHECK
+2026-12-14 12:30:21 ET  INFO    SIGNAL SHORT (close below lower band) at close 635.26: 192 shares = $499 risk at the stop ($121,971 position) | TP +1.38 / SL -2.60 from the fill price
+2026-12-14 12:30:21 ET  INFO    ENTRY SENT: SELL 192 QQQ market | id 7486597c-e5c7-447f-9e30-ca93d2dfd69f
+2026-12-14 12:30:26 ET  INFO    FILLED SELL 192 QQQ @ 634.68 (signal close 635.26, diff -0.59) | TP 633.30  SL 637.28 | risk $499  reward $265 | exit id fc4eb0b2-936f-4183-9584-ec7f1d4e5140
+2026-12-14 12:35:22 ET  INFO    Bar 12:30 close=636.88 | band 645.95 / 636.15 | VWAP 643.72 | 20d SMA 651.42 | pos -192 | day P&L -350 | equity 102588
+2026-12-14 12:40:02 ET  INFO    === Handing over to the next job (position 0) ===
