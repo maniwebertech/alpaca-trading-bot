@@ -54,3 +54,13 @@
 2026-12-14 12:30:26 ET  INFO    FILLED SELL 192 QQQ @ 634.68 (signal close 635.26, diff -0.59) | TP 633.30  SL 637.28 | risk $499  reward $265 | exit id fc4eb0b2-936f-4183-9584-ec7f1d4e5140
 2026-12-14 12:35:22 ET  INFO    Bar 12:30 close=636.88 | band 645.95 / 636.15 | VWAP 643.72 | 20d SMA 651.42 | pos -192 | day P&L -350 | equity 102588
 2026-12-14 12:40:02 ET  INFO    === Handing over to the next job (position 0) ===
+2026-12-14 12:40:35 ET  INFO    === Noise Band bot | QQQ Ultra-Safe | PAPER | ORDERS ON | until 16:01 ET ===
+2026-12-14 12:40:35 ET  INFO    Equity 102400 | start of day 102937 | risk/trade $500 | daily stop -$1500 | halt below $92000 | target $108000
+2026-12-14 12:40:36 ET  INFO    Loaded 4020 history bars (2026-09-30 to 2026-12-11), feed=iex
+2026-12-14 12:40:36 ET  INFO    Bar 12:35 close=637.67 | band 646.46 / 635.65 | VWAP 643.48 | 20d SMA 651.42 | pos 0 | day P&L -537 | equity 102400
+2026-12-14 12:45:23 ET  INFO    Bar 12:40 close=637.07 | band 646.76 / 635.34 | VWAP 643.37 | 20d SMA 651.42 | pos 0 | day P&L -537 | equity 102400
+2026-12-14 12:50:25 ET  INFO    Bar 12:45 close=637.51 | band 647.02 / 635.08 | VWAP 643.31 | 20d SMA 651.42 | pos 0 | day P&L -537 | equity 102400
+2026-12-14 12:55:21 ET  INFO    Bar 12:50 close=636.66 | band 647.28 / 634.83 | VWAP 643.24 | 20d SMA 651.42 | pos 0 | day P&L -537 | equity 102400
+2026-12-14 13:00:24 ET  INFO    Bar 12:55 close=636.02 | band 647.39 / 634.72 | VWAP 642.96 | 20d SMA 651.42 | pos 0 | day P&L -537 | equity 102400 | CHECK
+2026-12-14 13:00:24 ET  INFO    Check 13:00: no signal.
+2026-12-14 13:02:00 ET  INFO    HOURLY REPORT | equity 102400 | day P&L -537 (-0.52%) | position 0 | fills today 2 | daily stop room $963
