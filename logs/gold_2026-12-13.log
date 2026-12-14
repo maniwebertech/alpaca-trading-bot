@@ -59,3 +59,9 @@
 2026-12-14 02:30:01 ET  INFO    Status | broker Mon 10:30 20261214 | phase trade | price 339.72 (overnight, spread 0.03%) | range - | pos -147 stop 342.39 | done today | equity 101037
 2026-12-14 02:45:02 ET  INFO    Status | broker Mon 10:45 20261214 | phase trade | price 339.26 (overnight, spread 0.04%) | range - | pos -147 stop 342.39 | done today | equity 101045
 2026-12-14 03:00:03 ET  INFO    Status | broker Mon 11:00 20261214 | phase trade | price 339.08 (overnight, spread 0.13%) | range - | pos -147 stop 342.39 | done today | equity 101080
+2026-12-14 03:02:05 ET  INFO    Log uploaded to GitHub.
+2026-12-14 03:15:05 ET  INFO    Status | broker Mon 11:15 20261214 | phase trade | price 338.60 (overnight, spread 0.04%) | range - | pos -147 stop 342.39 | done today | equity 101158
+2026-12-14 03:30:00 ET  INFO    Status | broker Mon 11:30 20261214 | phase trade | price 338.14 (overnight, spread 0.04%) | range - | pos -147 stop 342.39 | done today | equity 101209
+2026-12-14 03:45:01 ET  INFO    Status | broker Mon 11:45 20261214 | phase trade | price 337.89 (overnight, spread 0.04%) | range - | pos -147 stop 342.39 | done today | equity 101242
+2026-12-14 04:00:02 ET  WARNING Only 15-min delayed prices right now (delayed_sip-delayed): the stop is watched late.
+2026-12-14 04:00:02 ET  INFO    Status | broker Mon 12:00 20261214 | phase trade | price 337.95 (delayed_sip-delayed, spread 0.00%) | range - | pos -147 stop 342.39 | done today | equity 101183
