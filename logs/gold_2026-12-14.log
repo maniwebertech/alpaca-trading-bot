@@ -98,3 +98,5 @@
 2026-12-14 22:45:04 ET  INFO    Status | broker Tue 06:45 20261215 | phase range | price 338.31 (overnight, spread 0.01%) | range building 335.83-339.15 (live) | pos 0 | waiting | equity 101261
 2026-12-14 23:00:05 ET  INFO    RANGE 20261215: high 339.15  low 334.60  width 4.55 (1.36%) | long above 339.15 (SL 335.76), short below 334.60 (SL 337.95)
 2026-12-14 23:00:05 ET  INFO    Status | broker Tue 07:00 20261215 | phase trade | price 338.46 (overnight, spread 0.13%) | range 334.60-339.15 | pos 0 | waiting | equity 101261
+2026-12-14 23:02:01 ET  INFO    Log uploaded to GitHub.
+2026-12-14 23:12:20 ET  INFO    === Run finished (position 0). The next run takes over. ===
