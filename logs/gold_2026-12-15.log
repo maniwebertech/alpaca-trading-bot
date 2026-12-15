@@ -19,3 +19,7 @@
 2026-12-15 07:30:01 ET  INFO    Status | broker Tue 15:30 20261215 | phase trade | price 338.68 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101345
 2026-12-15 07:45:04 ET  INFO    Status | broker Tue 15:45 20261215 | phase trade | price 339.16 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101383
 2026-12-15 08:00:02 ET  INFO    Status | broker Tue 16:00 20261215 | phase trade | price 339.42 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101390
+2026-12-15 08:15:02 ET  INFO    Status | broker Tue 16:15 20261215 | phase trade | price 339.46 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101405
+2026-12-15 08:30:05 ET  INFO    Status | broker Tue 16:30 20261215 | phase trade | price 339.57 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101389
+2026-12-15 08:45:03 ET  INFO    Status | broker Tue 16:45 20261215 | phase trade | price 339.46 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101174
+2026-12-15 09:00:00 ET  INFO    Status | broker Tue 17:00 20261215 | phase trade | price 338.00 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 100960
