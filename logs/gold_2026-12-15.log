@@ -1,0 +1,12 @@
+2026-12-15 05:03:29 ET  INFO    Lock taken by 49514262524 (heartbeat every 30 s, takeover after 90 s).
+2026-12-15 05:03:29 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101391 | for 5.83 h ===
+2026-12-15 05:03:29 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-15 05:03:29 ET  INFO    Prop | phase1 | day start equity 101261 | bot daily stop at 99761 (firm 98261) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-15 05:03:29 ET  INFO    Broker day 20261215 | range Mon 16:00-Mon 23:00 ET | trading until Tue 12:00 ET | already traded today
+2026-12-15 05:03:30 ET  INFO    Open position 147 GLD @ 338.58 found | stop 335.19
+2026-12-15 05:03:30 ET  WARNING Only 15-min delayed prices right now (delayed_sip-delayed): the stop is watched late.
+2026-12-15 05:03:30 ET  INFO    Status | broker Tue 13:03 20261215 | phase trade | price 339.30 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101391
+2026-12-15 05:15:02 ET  INFO    Status | broker Tue 13:15 20261215 | phase trade | price 339.37 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101352
+2026-12-15 05:30:04 ET  INFO    Status | broker Tue 13:30 20261215 | phase trade | price 339.22 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101329
+2026-12-15 05:45:01 ET  INFO    Status | broker Tue 13:45 20261215 | phase trade | price 339.05 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101349
+2026-12-15 06:00:04 ET  INFO    Status | broker Tue 14:00 20261215 | phase trade | price 339.19 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101317
