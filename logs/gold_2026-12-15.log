@@ -23,3 +23,10 @@
 2026-12-15 08:30:05 ET  INFO    Status | broker Tue 16:30 20261215 | phase trade | price 339.57 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101389
 2026-12-15 08:45:03 ET  INFO    Status | broker Tue 16:45 20261215 | phase trade | price 339.46 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101174
 2026-12-15 09:00:00 ET  INFO    Status | broker Tue 17:00 20261215 | phase trade | price 338.00 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 100960
+2026-12-15 09:02:03 ET  INFO    Log uploaded to GitHub.
+2026-12-15 09:15:00 ET  INFO    Status | broker Tue 17:15 20261215 | phase trade | price 336.54 (delayed_sip-delayed, spread 0.00%) | range - | pos 147 stop 335.19 | done today | equity 101006
+2026-12-15 09:30:05 ET  INFO    STOP HIT: price 332.23 (iex) vs stop 335.19
+2026-12-15 09:30:48 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-15 09:30:48 ET  INFO    Status | broker Tue 17:30 20261215 | phase trade | price 332.23 (iex, spread 3.03%) | range - | pos 147 stop 335.19 | done today | equity 101096
+2026-12-15 09:45:09 ET  INFO    Status | broker Tue 17:45 20261215 | phase trade | price 337.48 (iex, spread 0.01%) | range - | pos 147 stop 335.19 | done today | equity 101097
+2026-12-15 10:00:06 ET  INFO    Status | broker Tue 18:00 20261215 | phase trade | price 338.39 (iex, spread 0.04%) | range - | pos 147 stop 335.19 | done today | equity 101245
