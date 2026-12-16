@@ -33,3 +33,5 @@
 2026-12-16 09:30:06 ET  INFO    Status | broker Wed 17:30 20261216 | phase trade | price 333.72 (iex, spread 0.04%) | range - | pos -148 stop 339.57 | done today | equity 101667
 2026-12-16 09:45:00 ET  INFO    Status | broker Wed 17:45 20261216 | phase trade | price 333.52 (iex, spread 0.04%) | range - | pos -148 stop 339.57 | done today | equity 101707
 2026-12-16 10:00:01 ET  INFO    Status | broker Wed 18:00 20261216 | phase trade | price 333.76 (iex, spread 0.15%) | range - | pos -148 stop 339.57 | done today | equity 101639
+2026-12-16 10:15:06 ET  INFO    Status | broker Wed 18:15 20261216 | phase trade | price 332.63 (iex, spread 0.02%) | range - | pos -148 stop 339.57 | done today | equity 101836
+2026-12-16 10:15:17 ET  INFO    === Run finished (position -148). The next run takes over. ===
