@@ -44,3 +44,13 @@
 2026-12-17 12:00:23 ET  INFO    Bar 11:55 close=663.25 | band 654.26 / 635.58 | VWAP 658.73 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398 | CHECK
 2026-12-17 12:00:23 ET  INFO    Check 12:00: no signal.
 2026-12-17 12:02:04 ET  INFO    HOURLY REPORT | equity 102398 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-17 12:02:06 ET  INFO    Log uploaded to GitHub.
+2026-12-17 12:05:21 ET  INFO    Bar 12:00 close=663.45 | band 654.26 / 635.59 | VWAP 658.80 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:10:22 ET  INFO    Bar 12:05 close=663.79 | band 654.61 / 635.24 | VWAP 658.97 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:15:23 ET  INFO    Bar 12:10 close=663.04 | band 654.56 / 635.29 | VWAP 659.02 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:20:24 ET  INFO    Bar 12:15 close=662.58 | band 654.82 / 635.03 | VWAP 659.10 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:25:24 ET  INFO    Bar 12:20 close=662.88 | band 654.97 / 634.89 | VWAP 659.21 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:30:26 ET  INFO    Bar 12:25 close=662.95 | band 655.32 / 634.55 | VWAP 659.31 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398 | CHECK
+2026-12-17 12:30:26 ET  INFO    Check 12:30: no signal.
+2026-12-17 12:35:21 ET  INFO    Bar 12:30 close=663.62 | band 655.30 / 634.57 | VWAP 659.42 | 20d SMA 646.34 | pos 0 | day P&L +0 | equity 102398
+2026-12-17 12:40:02 ET  INFO    === Handing over to the next job (position 0) ===
