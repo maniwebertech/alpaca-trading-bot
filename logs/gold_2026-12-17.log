@@ -32,3 +32,6 @@
 2026-12-17 08:30:04 ET  INFO    Status | broker Thu 16:30 20261217 | phase trade | price 337.76 (delayed_sip-delayed, spread 0.00%) | range - | pos 148 stop 333.81 | done today | equity 102047
 2026-12-17 08:45:02 ET  INFO    Status | broker Thu 16:45 20261217 | phase trade | price 337.90 (delayed_sip-delayed, spread 0.00%) | range - | pos 148 stop 333.81 | done today | equity 101890
 2026-12-17 09:00:01 ET  INFO    Status | broker Thu 17:00 20261217 | phase trade | price 336.84 (delayed_sip-delayed, spread 0.00%) | range - | pos 148 stop 333.81 | done today | equity 101857
+2026-12-17 09:15:01 ET  INFO    Status | broker Thu 17:15 20261217 | phase trade | price 336.62 (delayed_sip-delayed, spread 0.00%) | range - | pos 148 stop 333.81 | done today | equity 101767
+2026-12-17 09:30:07 ET  INFO    Status | broker Thu 17:30 20261217 | phase trade | price 335.71 (iex, spread 0.02%) | range - | pos 148 stop 333.81 | done today | equity 101722
+2026-12-17 09:35:23 ET  INFO    === Run finished (position 148). The next run takes over. ===
