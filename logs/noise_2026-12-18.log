@@ -107,3 +107,75 @@
 2026-12-18 15:00:24 ET  INFO    Bar 14:55 close=676.95 | band 673.97 / 658.45 | VWAP 672.01 | 20d SMA 646.73 | pos 187 | day P&L +385 | equity 102783 | CHECK
 2026-12-18 15:00:24 ET  INFO    Check 15:00: no signal.
 2026-12-18 15:02:00 ET  INFO    HOURLY REPORT | equity 102716 | day P&L +319 (+0.31%) | position 187 | fills today 9 | daily stop room $1819
+2026-12-18 15:02:01 ET  WARNING Log upload step git push failed: fatal: unable to access 'https://github.com/maniwebertech/alpaca-trading-bot/': Recv failure: Connection reset by peer
+2026-12-18 15:05:21 ET  INFO    Bar 15:00 close=676.77 | band 674.04 / 658.38 | VWAP 672.06 | 20d SMA 646.73 | pos 187 | day P&L +301 | equity 102698
+2026-12-18 15:10:23 ET  INFO    Bar 15:05 close=676.73 | band 673.86 / 658.56 | VWAP 672.13 | 20d SMA 646.73 | pos 187 | day P&L +267 | equity 102665
+2026-12-18 15:15:24 ET  INFO    Bar 15:10 close=676.42 | band 674.02 / 658.40 | VWAP 672.15 | 20d SMA 646.73 | pos 187 | day P&L +222 | equity 102620
+2026-12-18 15:20:20 ET  INFO    Bar 15:15 close=676.10 | band 674.06 / 658.37 | VWAP 672.19 | 20d SMA 646.73 | pos 187 | day P&L +187 | equity 102584
+2026-12-18 15:25:22 ET  INFO    Bar 15:20 close=675.82 | band 674.49 / 657.93 | VWAP 672.26 | 20d SMA 646.73 | pos 187 | day P&L +118 | equity 102515
+2026-12-18 15:30:23 ET  INFO    Bar 15:25 close=676.23 | band 674.28 / 658.15 | VWAP 672.31 | 20d SMA 646.73 | pos 187 | day P&L +168 | equity 102566 | CHECK
+2026-12-18 15:30:23 ET  INFO    Check 15:30: no signal.
+2026-12-18 15:35:24 ET  INFO    Bar 15:30 close=676.48 | band 674.21 / 658.21 | VWAP 672.41 | 20d SMA 646.73 | pos 187 | day P&L +240 | equity 102638
+2026-12-18 15:40:21 ET  INFO    Bar 15:35 close=676.65 | band 674.08 / 658.34 | VWAP 672.47 | 20d SMA 646.73 | pos 187 | day P&L +267 | equity 102665
+2026-12-18 15:45:22 ET  INFO    Bar 15:40 close=676.36 | band 674.13 / 658.30 | VWAP 672.55 | 20d SMA 646.73 | pos 187 | day P&L +245 | equity 102642
+2026-12-18 15:50:24 ET  INFO    Bar 15:45 close=676.24 | band 673.94 / 658.49 | VWAP 672.68 | 20d SMA 646.73 | pos 187 | day P&L +146 | equity 102543
+2026-12-18 15:55:25 ET  INFO    Bar 15:50 close=677.02 | band 674.35 / 658.08 | VWAP 672.93 | 20d SMA 646.73 | pos 187 | day P&L +378 | equity 102775
+2026-12-18 15:55:26 ET  ERROR   Evaluation failed:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 201, in _one_request
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/positions/QQQ
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 368, in run
+    self.evaluate()
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 229, in evaluate
+    self.flatten(d.reason)
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 184, in flatten
+    self.trade.close_position(self.sym)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/trading/client.py", line 316, in close_position
+    response = self.delete(
+               ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 281, in delete
+    return self._request("DELETE", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 210, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {"available":"0","code":40310000,"existing_qty":"187","held_for_orders":"187","message":"insufficient qty available for order (requested: 187, available: 0)","symbol":"QQQ"}
+2026-12-18 15:58:03 ET  INFO    FLATTENED 187 shares of QQQ: end of session safety check (15:58)
+2026-12-18 15:58:09 ET  ERROR   Bot stopped with an error:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 201, in _one_request
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/positions/QQQ
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 409, in main
+    bot.run((h, m))
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 364, in run
+    self.flatten("end of session safety check (15:58)")
+  File "/home/runner/work/alpaca-trading-bot/alpaca-trading-bot/noise_bot.py", line 184, in flatten
+    self.trade.close_position(self.sym)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/trading/client.py", line 316, in close_position
+    response = self.delete(
+               ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 281, in delete
+    return self._request("DELETE", path, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 210, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {"available":"0","code":40310000,"existing_qty":"133","held_for_orders":"133","message":"insufficient qty available for order (requested: 133, available: 0)","symbol":"QQQ"}
