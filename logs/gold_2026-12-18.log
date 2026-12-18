@@ -42,3 +42,10 @@
 2026-12-18 14:46:52 ET  INFO    Broker day 20261218 | range Thu 16:00-Thu 23:00 ET | trading until Fri 12:00 ET | already traded today
 2026-12-18 14:46:52 ET  INFO    Status | broker Fri 22:46 20261218 | phase closed | price 339.02 (iex, spread 2.52%) | range - | pos 0 | done today | equity 102007
 2026-12-18 15:00:06 ET  INFO    Status | broker Fri 23:00 20261218 | phase closed | price 334.71 (iex, spread 0.01%) | range - | pos 0 | done today | equity 102007
+2026-12-18 15:02:06 ET  INFO    Log uploaded to GitHub.
+2026-12-18 15:15:04 ET  INFO    Status | broker Fri 23:15 20261218 | phase closed | price 339.02 (iex, spread 2.52%) | range - | pos 0 | done today | equity 102007
+2026-12-18 15:30:06 ET  INFO    Status | broker Fri 23:30 20261218 | phase closed | price 334.76 (iex, spread 0.01%) | range - | pos 0 | done today | equity 102007
+2026-12-18 15:45:08 ET  INFO    Status | broker Fri 23:45 20261218 | phase closed | price 334.61 (iex, spread 0.01%) | range - | pos 0 | done today | equity 102007
+2026-12-18 16:00:02 ET  INFO    Prop | phase1 | day start equity 102007 | bot daily stop at 100507 (firm 99007) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-18 16:00:02 ET  INFO    Broker day 20261219 | range Fri 16:00-Fri 23:00 ET | trading until Sat 12:00 ET
+2026-12-18 16:00:03 ET  INFO    Status | broker Sat 00:00 20261219 | phase range | price 333.29 (iex, spread 6.02%) | range - | pos 0 | waiting | equity 102007
