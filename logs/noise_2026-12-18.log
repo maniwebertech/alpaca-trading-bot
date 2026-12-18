@@ -29,3 +29,23 @@
 2026-12-18 11:00:24 ET  INFO    Bar 10:55 close=671.86 | band 672.25 / 660.17 | VWAP 667.56 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398 | CHECK
 2026-12-18 11:00:24 ET  INFO    Check 11:00: no signal.
 2026-12-18 11:02:01 ET  INFO    HOURLY REPORT | equity 102398 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-18 11:02:03 ET  INFO    Log uploaded to GitHub.
+2026-12-18 11:05:24 ET  INFO    Bar 11:00 close=671.98 | band 672.53 / 659.89 | VWAP 667.66 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398
+2026-12-18 11:10:21 ET  INFO    Bar 11:05 close=673.08 | band 672.42 / 660.00 | VWAP 667.76 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398
+2026-12-18 11:15:23 ET  INFO    Bar 11:10 close=673.52 | band 672.33 / 660.08 | VWAP 667.88 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398
+2026-12-18 11:20:21 ET  INFO    Bar 11:15 close=673.16 | band 672.23 / 660.19 | VWAP 667.98 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398
+2026-12-18 11:25:23 ET  INFO    Bar 11:20 close=673.57 | band 672.41 / 660.00 | VWAP 668.15 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398
+2026-12-18 11:30:22 ET  INFO    Bar 11:25 close=673.79 | band 672.47 / 659.94 | VWAP 668.31 | 20d SMA 646.73 | pos 0 | day P&L +0 | equity 102398 | CHECK
+2026-12-18 11:30:23 ET  INFO    SIGNAL LONG (close above upper band) at close 673.79: 187 shares = $499 risk at the stop ($125,999 position) | TP +1.42 / SL -2.67 from the fill price
+2026-12-18 11:30:23 ET  INFO    ENTRY SENT: BUY 187 QQQ market | id d9de778e-a76d-430e-aed6-d22afff77c48
+2026-12-18 11:30:31 ET  INFO    FILLED BUY 187 QQQ @ 674.13 (signal close 673.79, diff +0.34) | TP 675.55  SL 671.46 | risk $499  reward $266 | exit id 75ae027e-afec-4013-8e86-6d26aec43e49
+2026-12-18 11:35:24 ET  INFO    Bar 11:30 close=674.31 | band 672.54 / 659.87 | VWAP 668.44 | 20d SMA 646.73 | pos 187 | day P&L +73 | equity 102470
+2026-12-18 11:40:20 ET  INFO    Bar 11:35 close=674.67 | band 672.35 / 660.06 | VWAP 668.68 | 20d SMA 646.73 | pos 187 | day P&L +84 | equity 102481
+2026-12-18 11:45:23 ET  INFO    Bar 11:40 close=675.14 | band 672.17 / 660.25 | VWAP 668.87 | 20d SMA 646.73 | pos 187 | day P&L +170 | equity 102568
+2026-12-18 11:50:24 ET  INFO    Bar 11:45 close=675.90 | band 672.21 / 660.21 | VWAP 669.10 | 20d SMA 646.73 | pos 0 | day P&L +269 | equity 102666
+2026-12-18 11:55:21 ET  INFO    Bar 11:50 close=676.09 | band 672.07 / 660.35 | VWAP 669.47 | 20d SMA 646.73 | pos 0 | day P&L +269 | equity 102666
+2026-12-18 12:00:24 ET  INFO    Bar 11:55 close=675.41 | band 672.00 / 660.41 | VWAP 669.68 | 20d SMA 646.73 | pos 0 | day P&L +269 | equity 102666 | CHECK
+2026-12-18 12:00:24 ET  INFO    SIGNAL LONG (close above upper band) at close 675.41: 187 shares = $499 risk at the stop ($126,303 position) | TP +1.42 / SL -2.67 from the fill price
+2026-12-18 12:00:24 ET  INFO    ENTRY SENT: BUY 187 QQQ market | id 4d357ac0-b24d-4584-8fed-7359081a7565
+2026-12-18 12:00:29 ET  INFO    FILLED BUY 187 QQQ @ 675.40 (signal close 675.41, diff -0.01) | TP 676.82  SL 672.73 | risk $499  reward $266 | exit id a0e3993c-51d3-414e-b4ed-d06541309241
+2026-12-18 12:02:01 ET  INFO    HOURLY REPORT | equity 102820 | day P&L +422 (+0.41%) | position 187 | fills today 3 | daily stop room $1922
