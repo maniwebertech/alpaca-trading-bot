@@ -49,3 +49,15 @@
 2026-12-18 12:00:24 ET  INFO    ENTRY SENT: BUY 187 QQQ market | id 4d357ac0-b24d-4584-8fed-7359081a7565
 2026-12-18 12:00:29 ET  INFO    FILLED BUY 187 QQQ @ 675.40 (signal close 675.41, diff -0.01) | TP 676.82  SL 672.73 | risk $499  reward $266 | exit id a0e3993c-51d3-414e-b4ed-d06541309241
 2026-12-18 12:02:01 ET  INFO    HOURLY REPORT | equity 102820 | day P&L +422 (+0.41%) | position 187 | fills today 3 | daily stop room $1922
+2026-12-18 12:02:02 ET  INFO    Log uploaded to GitHub.
+2026-12-18 12:05:24 ET  INFO    Bar 12:00 close=676.80 | band 672.05 / 660.36 | VWAP 670.01 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946
+2026-12-18 12:10:21 ET  INFO    Bar 12:05 close=675.39 | band 672.40 / 660.02 | VWAP 670.27 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946
+2026-12-18 12:15:23 ET  INFO    Bar 12:10 close=676.00 | band 672.28 / 660.13 | VWAP 670.43 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946
+2026-12-18 12:20:20 ET  INFO    Bar 12:15 close=676.24 | band 672.49 / 659.92 | VWAP 670.52 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946
+2026-12-18 12:25:23 ET  INFO    Bar 12:20 close=676.84 | band 672.65 / 659.77 | VWAP 670.60 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946
+2026-12-18 12:30:26 ET  INFO    Bar 12:25 close=676.36 | band 673.01 / 659.40 | VWAP 670.73 | 20d SMA 646.73 | pos 0 | day P&L +549 | equity 102946 | CHECK
+2026-12-18 12:30:26 ET  INFO    SIGNAL LONG (close above upper band) at close 676.36: 187 shares = $499 risk at the stop ($126,478 position) | TP +1.42 / SL -2.67 from the fill price
+2026-12-18 12:30:27 ET  INFO    ENTRY SENT: BUY 187 QQQ market | id 8f3afa62-2257-493a-91f2-3b44f85b3392
+2026-12-18 12:30:32 ET  INFO    FILLED BUY 187 QQQ @ 676.35 (signal close 676.36, diff -0.00) | TP 677.77  SL 673.68 | risk $499  reward $266 | exit id 63fc07e9-15b6-423f-9f25-8142bc1a09f8
+2026-12-18 12:35:24 ET  INFO    Bar 12:30 close=676.03 | band 673.05 / 659.37 | VWAP 670.79 | 20d SMA 646.73 | pos 187 | day P&L +483 | equity 102881
+2026-12-18 12:40:00 ET  INFO    === Handing over to the next job (position 187) ===
