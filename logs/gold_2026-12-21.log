@@ -22,3 +22,9 @@
 2026-12-21 08:30:03 ET  INFO    Status | broker Mon 16:30 20261221 | phase trade | price 333.95 (delayed_sip-delayed, spread 0.00%) | range - | pos -149 stop 337.23 | done today | equity 102064
 2026-12-21 08:45:02 ET  INFO    Status | broker Mon 16:45 20261221 | phase trade | price 333.50 (delayed_sip-delayed, spread 0.00%) | range - | pos -149 stop 337.23 | done today | equity 102151
 2026-12-21 09:00:00 ET  INFO    Status | broker Mon 17:00 20261221 | phase trade | price 332.92 (delayed_sip-delayed, spread 0.00%) | range - | pos -149 stop 337.23 | done today | equity 102246
+2026-12-21 09:15:00 ET  INFO    Status | broker Mon 17:15 20261221 | phase trade | price 332.28 (delayed_sip-delayed, spread 0.00%) | range - | pos -149 stop 337.23 | done today | equity 102304
+2026-12-21 09:30:03 ET  INFO    Status | broker Mon 17:30 20261221 | phase trade | price 327.03 (iex, spread 3.05%) | range - | pos -149 stop 337.23 | done today | equity 102286
+2026-12-21 09:39:35 ET  INFO    STOP HIT: price 337.25 (iex) vs stop 337.23
+2026-12-21 09:39:46 ET  INFO    CLOSED 149 GLD @ 332.50 (stop loss, market)
+2026-12-21 09:45:00 ET  INFO    Status | broker Mon 17:45 20261221 | phase trade | price 332.29 (iex, spread 0.02%) | range - | pos 0 | done today | equity 102213
+2026-12-21 10:00:06 ET  INFO    Status | broker Mon 18:00 20261221 | phase trade | price 331.75 (iex, spread 4.14%) | range - | pos 0 | done today | equity 102213
