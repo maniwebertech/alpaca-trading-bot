@@ -3,3 +3,4 @@
 2026-12-21 07:00:44 ET  WARNING Position left over from a previous day: closing it at the open.
 2026-12-21 07:00:44 ET  INFO    Loaded 4020 history bars (2026-10-07 to 2026-12-18), feed=iex
 2026-12-21 08:02:04 ET  INFO    HOURLY REPORT | equity 102760 | day P&L +15 (+0.01%) | position 8 | fills today 0 | daily stop room $1515
+2026-12-21 09:02:01 ET  INFO    HOURLY REPORT | equity 102752 | day P&L +8 (+0.01%) | position 8 | fills today 0 | daily stop room $1508
