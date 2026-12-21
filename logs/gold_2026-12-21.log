@@ -28,3 +28,7 @@
 2026-12-21 09:39:46 ET  INFO    CLOSED 149 GLD @ 332.50 (stop loss, market)
 2026-12-21 09:45:00 ET  INFO    Status | broker Mon 17:45 20261221 | phase trade | price 332.29 (iex, spread 0.02%) | range - | pos 0 | done today | equity 102213
 2026-12-21 10:00:06 ET  INFO    Status | broker Mon 18:00 20261221 | phase trade | price 331.75 (iex, spread 4.14%) | range - | pos 0 | done today | equity 102213
+2026-12-21 10:15:03 ET  INFO    Status | broker Mon 18:15 20261221 | phase trade | price 328.27 (iex, spread 2.06%) | range - | pos 0 | done today | equity 102213
+2026-12-21 10:30:00 ET  INFO    Status | broker Mon 18:30 20261221 | phase trade | price 331.91 (iex, spread 4.23%) | range - | pos 0 | done today | equity 102213
+2026-12-21 10:45:05 ET  INFO    Status | broker Mon 18:45 20261221 | phase trade | price 331.62 (iex, spread 0.16%) | range - | pos 0 | done today | equity 102213
+2026-12-21 11:00:04 ET  INFO    Status | broker Mon 19:00 20261221 | phase trade | price 331.97 (iex, spread 4.27%) | range - | pos 0 | done today | equity 102213
