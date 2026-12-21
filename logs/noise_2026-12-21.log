@@ -115,3 +115,7 @@ alpaca.common.exceptions.APIError: {"available":"0","code":40310000,"existing_qt
 2026-12-21 14:10:21 ET  INFO    Bar 14:05 close=675.86 | band 686.59 / 669.99 | VWAP 676.21 | 20d SMA 647.24 | pos 0 | day P&L -23 | equity 102721
 2026-12-21 14:15:23 ET  INFO    Bar 14:10 close=675.75 | band 686.38 / 670.21 | VWAP 676.20 | 20d SMA 647.24 | pos 0 | day P&L -23 | equity 102721
 2026-12-21 14:20:24 ET  INFO    Bar 14:15 close=675.95 | band 686.41 / 670.17 | VWAP 676.19 | 20d SMA 647.24 | pos 0 | day P&L -23 | equity 102721
+2026-12-21 14:21:21 ET  INFO    === Noise Band bot | QQQ Ultra-Safe | PAPER | ORDERS ON | until 12:40 ET ===
+2026-12-21 14:21:21 ET  INFO    Equity 102721 | start of day 102744 | risk/trade $500 | daily stop -$1500 | halt below $92000 | target $108000
+2026-12-21 14:21:22 ET  INFO    Loaded 4020 history bars (2026-10-07 to 2026-12-18), feed=iex
+2026-12-21 14:21:22 ET  INFO    === Handing over to the next job (position 0) ===
