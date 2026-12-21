@@ -35,3 +35,15 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 210, in _one_request
     raise APIError(error, http_error)
 alpaca.common.exceptions.APIError: {"available":"0","code":40310000,"existing_qty":"8","held_for_orders":"8","message":"insufficient qty available for order (requested: 8, available: 0)","symbol":"QQQ"}
+2026-12-21 09:30:57 ET  INFO    === Noise Band bot | QQQ Ultra-Safe | PAPER | ORDERS ON | until 16:01 ET ===
+2026-12-21 09:30:57 ET  INFO    Equity 102763 | start of day 102744 | risk/trade $500 | daily stop -$1500 | halt below $92000 | target $108000
+2026-12-21 09:30:57 ET  WARNING Position left over from a previous day: closing it at the open.
+2026-12-21 09:30:58 ET  INFO    Loaded 4020 history bars (2026-10-07 to 2026-12-18), feed=iex
+2026-12-21 09:35:25 ET  INFO    Bar 09:30 close=680.08 | band 681.80 / 674.76 | VWAP 680.08 | 20d SMA 647.24 | pos 8 | day P&L +16 | equity 102760
+2026-12-21 09:40:22 ET  INFO    Bar 09:35 close=676.91 | band 682.76 / 673.81 | VWAP 679.33 | 20d SMA 647.24 | pos 8 | day P&L -1 | equity 102743
+2026-12-21 09:45:24 ET  INFO    Bar 09:40 close=676.68 | band 682.84 / 673.72 | VWAP 678.78 | 20d SMA 647.24 | pos 8 | day P&L -11 | equity 102734
+2026-12-21 09:50:22 ET  INFO    Bar 09:45 close=675.08 | band 683.91 / 672.66 | VWAP 678.43 | 20d SMA 647.24 | pos 8 | day P&L -23 | equity 102721
+2026-12-21 09:55:24 ET  INFO    Bar 09:50 close=675.25 | band 684.01 / 672.56 | VWAP 678.28 | 20d SMA 647.24 | pos 8 | day P&L -22 | equity 102723
+2026-12-21 10:00:22 ET  INFO    Bar 09:55 close=674.35 | band 683.77 / 672.80 | VWAP 678.03 | 20d SMA 647.24 | pos 8 | day P&L -25 | equity 102719 | CHECK
+2026-12-21 10:00:25 ET  INFO    FLATTENED 8 shares of QQQ: band exit
+2026-12-21 10:02:02 ET  INFO    HOURLY REPORT | equity 102721 | day P&L -23 (-0.02%) | position 0 | fills today 1 | daily stop room $1477
