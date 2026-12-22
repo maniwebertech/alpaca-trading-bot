@@ -24,3 +24,17 @@
 2026-12-22 08:30:04 ET  INFO    Status | broker Tue 16:30 20261222 | phase trade | price 327.33 (delayed_sip-delayed, spread 0.00%) | range - | pos -151 stop 333.10 | done today | equity 102470
 2026-12-22 08:45:04 ET  INFO    Status | broker Tue 16:45 20261222 | phase trade | price 328.09 (delayed_sip-delayed, spread 0.00%) | range - | pos -151 stop 333.10 | done today | equity 102496
 2026-12-22 09:00:04 ET  INFO    Status | broker Tue 17:00 20261222 | phase trade | price 327.92 (delayed_sip-delayed, spread 0.00%) | range - | pos -151 stop 333.10 | done today | equity 102427
+2026-12-22 09:15:00 ET  INFO    Status | broker Tue 17:15 20261222 | phase trade | price 328.38 (delayed_sip-delayed, spread 0.00%) | range - | pos -151 stop 333.10 | done today | equity 102333
+2026-12-22 09:30:06 ET  INFO    Status | broker Tue 17:30 20261222 | phase trade | price 326.18 (iex, spread 1.89%) | range - | pos -151 stop 333.10 | done today | equity 102302
+2026-12-22 09:30:47 ET  INFO    STOP HIT: price 334.27 (iex) vs stop 333.10
+2026-12-22 09:31:16 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-22 09:31:42 ET  INFO    STOP HIT: price 334.19 (iex) vs stop 333.10
+2026-12-22 09:32:06 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-22 09:32:37 ET  INFO    STOP HIT: price 334.19 (iex) vs stop 333.10
+2026-12-22 09:32:59 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-22 09:33:50 ET  INFO    STOP HIT: price 334.06 (iex) vs stop 333.10
+2026-12-22 09:34:12 ET  WARNING Exit market not filled in 20 s (partially_filled, filled 34). Retrying with a new price.
+2026-12-22 09:34:33 ET  INFO    STOP HIT: price 334.15 (iex) vs stop 333.10
+2026-12-22 09:34:51 ET  INFO    CLOSED 117 GLD @ 329.21 (stop loss, market)
+2026-12-22 09:45:01 ET  INFO    Status | broker Tue 17:45 20261222 | phase trade | price 330.21 (iex, spread 0.02%) | range - | pos 0 | done today | equity 102306
+2026-12-22 10:00:06 ET  INFO    Status | broker Tue 18:00 20261222 | phase trade | price 326.81 (iex, spread 2.27%) | range - | pos 0 | done today | equity 102306
