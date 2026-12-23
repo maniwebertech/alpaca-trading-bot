@@ -96,3 +96,17 @@
 2026-12-23 15:00:22 ET  INFO    Bar 14:55 close=675.12 | band 675.93 / 661.44 | VWAP 672.64 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721 | CHECK
 2026-12-23 15:00:22 ET  INFO    Check 15:00: no signal.
 2026-12-23 15:02:02 ET  INFO    HOURLY REPORT | equity 102721 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
+2026-12-23 15:02:04 ET  INFO    Log uploaded to GitHub.
+2026-12-23 15:05:24 ET  INFO    Bar 15:00 close=675.34 | band 675.92 / 661.45 | VWAP 672.67 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:10:21 ET  INFO    Bar 15:05 close=675.33 | band 675.80 / 661.58 | VWAP 672.69 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:15:22 ET  INFO    Bar 15:10 close=675.86 | band 675.92 / 661.46 | VWAP 672.77 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:20:23 ET  INFO    Bar 15:15 close=675.66 | band 675.95 / 661.42 | VWAP 672.85 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:25:24 ET  INFO    Bar 15:20 close=675.90 | band 676.26 / 661.12 | VWAP 672.97 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:30:21 ET  INFO    Bar 15:25 close=675.54 | band 676.11 / 661.26 | VWAP 673.04 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721 | CHECK
+2026-12-23 15:30:21 ET  INFO    Check 15:30: no signal.
+2026-12-23 15:35:22 ET  INFO    Bar 15:30 close=675.84 | band 675.99 / 661.38 | VWAP 673.11 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:40:23 ET  INFO    Bar 15:35 close=675.78 | band 675.88 / 661.50 | VWAP 673.18 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:45:25 ET  INFO    Bar 15:40 close=675.44 | band 675.81 / 661.57 | VWAP 673.23 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:50:21 ET  INFO    Bar 15:45 close=675.93 | band 675.70 / 661.68 | VWAP 673.32 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 15:55:22 ET  INFO    Bar 15:50 close=677.05 | band 676.19 / 661.18 | VWAP 673.53 | 20d SMA 651.66 | pos 0 | day P&L +0 | equity 102721
+2026-12-23 16:01:04 ET  INFO    === Session done | day P&L +0 | equity 102721 ===
