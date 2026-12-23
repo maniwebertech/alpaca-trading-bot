@@ -50,3 +50,4 @@
 2026-12-23 09:34:56 ET  INFO    CLOSED 36 GLD @ 328.33 (stop loss, market)
 2026-12-23 09:45:03 ET  INFO    Status | broker Wed 17:45 20261223 | phase trade | price 325.17 (iex, spread 2.25%) | range - | pos 0 | done today | equity 102452
 2026-12-23 10:00:06 ET  INFO    Status | broker Wed 18:00 20261223 | phase trade | price 328.36 (iex, spread 0.29%) | range - | pos 0 | done today | equity 102452
+2026-12-23 10:14:23 ET  INFO    === Run finished (position 0). The next run takes over. ===
