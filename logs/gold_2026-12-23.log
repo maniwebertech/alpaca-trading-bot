@@ -93,3 +93,11 @@
 2026-12-23 21:55:42 ET  INFO    Broker day 20261224 | range Wed 16:00-Wed 23:00 ET | trading until Thu 12:00 ET
 2026-12-23 21:55:42 ET  INFO    Status | broker Thu 05:55 20261224 | phase range | price 332.59 (overnight, spread 0.02%) | range building 332.59-332.59 (live) | pos 0 | waiting | equity 102452
 2026-12-23 22:00:03 ET  INFO    Status | broker Thu 06:00 20261224 | phase range | price 332.59 (overnight, spread 0.04%) | range building 332.49-332.75 (live) | pos 0 | waiting | equity 102452
+2026-12-23 22:02:05 ET  INFO    Log uploaded to GitHub.
+2026-12-23 22:15:04 ET  INFO    Status | broker Thu 06:15 20261224 | phase range | price 332.03 (overnight, spread 0.03%) | range building 331.93-332.95 (live) | pos 0 | waiting | equity 102452
+2026-12-23 22:30:04 ET  INFO    Status | broker Thu 06:30 20261224 | phase range | price 332.37 (overnight, spread 0.03%) | range building 331.79-332.95 (live) | pos 0 | waiting | equity 102452
+2026-12-23 22:45:04 ET  INFO    Status | broker Thu 06:45 20261224 | phase range | price 332.71 (overnight, spread 0.03%) | range building 331.79-332.98 (live) | pos 0 | waiting | equity 102452
+2026-12-23 23:00:03 ET  INFO    RANGE 20261224: high 333.01  low 330.30  width 2.71 (0.82%) | long above 333.01 (SL 329.68), short below 330.30 (SL 333.60)
+2026-12-23 23:00:03 ET  INFO    Status | broker Thu 07:00 20261224 | phase trade | price 332.78 (overnight, spread 0.04%) | range 330.30-333.01 | pos 0 | waiting | equity 102452
+2026-12-23 23:00:54 ET  INFO    BREAKOUT LONG: price 333.06 (bid 333.00 / ask 333.12, overnight) crossed 333.01 | 150 shares, limit 334.12 | planned risk $499 (0.49% of equity 102452)
+2026-12-23 23:00:54 ET  INFO    FILLED LONG 150 GLD @ 333.06 (breakout level 333.01, diff +0.05) | STOP 329.73 | risk $499
