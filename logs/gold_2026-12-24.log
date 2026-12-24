@@ -26,3 +26,9 @@
 2026-12-24 07:30:03 ET  INFO    Status | broker Thu 15:30 20261224 | phase trade | price 333.40 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102462
 2026-12-24 07:45:00 ET  INFO    Status | broker Thu 15:45 20261224 | phase trade | price 333.13 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102482
 2026-12-24 08:00:02 ET  INFO    Status | broker Thu 16:00 20261224 | phase trade | price 333.27 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102461
+2026-12-24 08:02:06 ET  WARNING Log upload step git push failed: To https://github.com/maniwebertech/alpaca-trading-bot
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 5286403de2ce80079350fb0a54bbb6368a67c3c1 but expected 1e977f15f841bf7
+2026-12-24 08:15:00 ET  INFO    Status | broker Thu 16:15 20261224 | phase trade | price 333.13 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102515
+2026-12-24 08:30:02 ET  INFO    Status | broker Thu 16:30 20261224 | phase trade | price 333.49 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102506
+2026-12-24 08:45:04 ET  INFO    Status | broker Thu 16:45 20261224 | phase trade | price 333.43 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102556
+2026-12-24 09:00:00 ET  INFO    Status | broker Thu 17:00 20261224 | phase trade | price 333.76 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102536
