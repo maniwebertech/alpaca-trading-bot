@@ -32,3 +32,16 @@
 2026-12-24 08:30:02 ET  INFO    Status | broker Thu 16:30 20261224 | phase trade | price 333.49 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102506
 2026-12-24 08:45:04 ET  INFO    Status | broker Thu 16:45 20261224 | phase trade | price 333.43 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102556
 2026-12-24 09:00:00 ET  INFO    Status | broker Thu 17:00 20261224 | phase trade | price 333.76 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102536
+2026-12-24 09:15:00 ET  INFO    Status | broker Thu 17:15 20261224 | phase trade | price 333.63 (delayed_sip-delayed, spread 0.00%) | range - | pos 150 stop 329.73 | done today | equity 102469
+2026-12-24 09:30:03 ET  INFO    Status | broker Thu 17:30 20261224 | phase trade | price 338.10 (iex, spread 3.02%) | range - | pos 150 stop 329.73 | done today | equity 102463
+2026-12-24 09:30:24 ET  INFO    STOP HIT: price 327.93 (iex) vs stop 329.73
+2026-12-24 09:30:54 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-24 09:31:30 ET  INFO    STOP HIT: price 327.83 (iex) vs stop 329.73
+2026-12-24 09:31:53 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-24 09:32:40 ET  INFO    STOP HIT: price 327.99 (iex) vs stop 329.73
+2026-12-24 09:33:02 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-24 09:33:12 ET  INFO    STOP HIT: price 327.99 (iex) vs stop 329.73
+2026-12-24 09:33:34 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
+2026-12-24 09:33:44 ET  INFO    STOP HIT: price 327.99 (iex) vs stop 329.73
+2026-12-24 09:33:59 ET  INFO    CLOSED 150 GLD @ 332.55 (stop loss, market)
+2026-12-24 09:35:28 ET  INFO    === Run finished (position 0). The next run takes over. ===
