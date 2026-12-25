@@ -98,3 +98,9 @@
 2026-12-24 22:45:02 ET  INFO    Status | broker Fri 06:45 20261225 | phase range | price no data | range - | pos 0 | waiting | equity 102374
 2026-12-24 23:00:00 ET  INFO    Range: waiting for the delayed bars of the last 15 minutes (bot was not watching then).
 2026-12-24 23:00:00 ET  INFO    Status | broker Fri 07:00 20261225 | phase trade | price no data | range - | pos 0 | waiting | equity 102374
+2026-12-24 23:02:03 ET  INFO    Log uploaded to GitHub.
+2026-12-24 23:15:00 ET  INFO    Status | broker Fri 07:15 20261225 | phase trade | price no data | range - | pos 0 | waiting | equity 102374
+2026-12-24 23:16:01 ET  INFO    RANGE 20261225: high 332.99  low 332.80  width 0.19 (0.06%) | long above 332.99 (SL 329.66), short below 332.80 (SL 336.13)
+2026-12-24 23:30:03 ET  INFO    Status | broker Fri 07:30 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102374
+2026-12-24 23:45:01 ET  INFO    Status | broker Fri 07:45 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102374
+2026-12-25 00:00:00 ET  INFO    Status | broker Fri 08:00 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102374
