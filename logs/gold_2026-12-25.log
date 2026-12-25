@@ -59,3 +59,7 @@
 2026-12-25 13:30:01 ET  INFO    Status | broker Fri 21:30 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
 2026-12-25 13:45:03 ET  INFO    Status | broker Fri 21:45 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
 2026-12-25 14:00:04 ET  INFO    Status | broker Fri 22:00 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 14:15:01 ET  INFO    Status | broker Fri 22:15 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 14:30:03 ET  INFO    Status | broker Fri 22:30 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 14:45:00 ET  INFO    Status | broker Fri 22:45 20261225 | phase closed | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 14:47:15 ET  INFO    === Run finished (position 0). The next run takes over. ===
