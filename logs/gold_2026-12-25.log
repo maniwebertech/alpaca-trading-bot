@@ -39,3 +39,7 @@
 2026-12-25 08:57:28 ET  INFO    RANGE 20261225: high 332.99  low 332.80  width 0.19 (0.06%) | long above 332.99 (SL 329.66), short below 332.80 (SL 336.13)
 2026-12-25 08:57:28 ET  INFO    Status | broker Fri 16:57 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
 2026-12-25 09:00:04 ET  INFO    Status | broker Fri 17:00 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 09:15:05 ET  INFO    Status | broker Fri 17:15 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 09:30:05 ET  INFO    Status | broker Fri 17:30 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 09:45:00 ET  INFO    Status | broker Fri 17:45 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
+2026-12-25 10:00:01 ET  INFO    Status | broker Fri 18:00 20261225 | phase trade | price no data | range 332.80-332.99 | pos 0 | waiting | equity 102373
