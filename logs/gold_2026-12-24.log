@@ -80,3 +80,6 @@
 2026-12-24 20:30:03 ET  INFO    Status | broker Fri 04:30 20261225 | phase range | price no data | range - | pos 0 | waiting | equity 102374
 2026-12-24 20:45:01 ET  INFO    Status | broker Fri 04:45 20261225 | phase range | price no data | range - | pos 0 | waiting | equity 102374
 2026-12-24 21:00:05 ET  INFO    Status | broker Fri 05:00 20261225 | phase range | price no data | range - | pos 0 | waiting | equity 102374
+2026-12-24 21:02:04 ET  INFO    Log uploaded to GitHub.
+2026-12-24 21:15:05 ET  INFO    Status | broker Fri 05:15 20261225 | phase range | price no data | range - | pos 0 | waiting | equity 102374
+2026-12-24 21:15:36 ET  INFO    === Run finished (position 0). The next run takes over. ===
