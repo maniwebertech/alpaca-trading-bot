@@ -56,3 +56,13 @@ hint: Up
 2026-12-28 12:30:22 ET  INFO    Check 12:30: no signal.
 2026-12-28 12:35:23 ET  INFO    Bar 12:30 close=675.67 | band 685.86 / 670.04 | VWAP 675.07 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721
 2026-12-28 12:40:04 ET  INFO    === Handing over to the next job (position 0) ===
+2026-12-28 12:40:37 ET  INFO    === Noise Band bot | QQQ Ultra-Safe | PAPER | ORDERS ON | until 16:01 ET ===
+2026-12-28 12:40:37 ET  INFO    Equity 102721 | start of day 102721 | risk/trade $500 | daily stop -$1500 | halt below $92000 | target $108000
+2026-12-28 12:40:37 ET  INFO    Loaded 3908 history bars (2026-10-14 to 2026-12-24), feed=iex
+2026-12-28 12:40:38 ET  INFO    Bar 12:35 close=675.75 | band 685.72 / 670.18 | VWAP 675.08 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721
+2026-12-28 12:45:25 ET  INFO    Bar 12:40 close=675.55 | band 685.67 / 670.24 | VWAP 675.11 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721
+2026-12-28 12:50:22 ET  INFO    Bar 12:45 close=675.54 | band 685.75 / 670.16 | VWAP 675.11 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721
+2026-12-28 12:55:23 ET  INFO    Bar 12:50 close=675.38 | band 685.98 / 669.93 | VWAP 675.12 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721
+2026-12-28 13:00:24 ET  INFO    Bar 12:55 close=675.32 | band 686.05 / 669.85 | VWAP 675.12 | 20d SMA 656.02 | pos 0 | day P&L +0 | equity 102721 | CHECK
+2026-12-28 13:00:24 ET  INFO    Check 13:00: no signal.
+2026-12-28 13:02:00 ET  INFO    HOURLY REPORT | equity 102721 | day P&L +0 (+0.00%) | position 0 | fills today 0 | daily stop room $1500
