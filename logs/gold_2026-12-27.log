@@ -31,3 +31,8 @@
 2026-12-27 23:00:05 ET  INFO    Status | broker Mon 07:00 20261228 | phase trade | price 328.75 (overnight, spread 0.03%) | range 328.36-333.60 | pos 0 | waiting | equity 102373
 2026-12-27 23:01:01 ET  INFO    BREAKOUT SHORT: price 328.34 (bid 328.30 / ask 328.38, overnight) crossed 328.36 | 152 shares, limit 327.32 | planned risk $499 (0.49% of equity 102373)
 2026-12-27 23:01:01 ET  INFO    FILLED SHORT 152 GLD @ 328.28 (breakout level 328.36, diff -0.08) | STOP 331.56 | risk $499
+2026-12-27 23:02:04 ET  INFO    Log uploaded to GitHub.
+2026-12-27 23:15:04 ET  INFO    Status | broker Mon 07:15 20261228 | phase trade | price 328.88 (overnight, spread 0.03%) | range 328.36-333.60 | pos -152 stop 331.56 | done today | equity 102275
+2026-12-27 23:30:03 ET  INFO    Status | broker Mon 07:30 20261228 | phase trade | price 329.07 (overnight, spread 0.03%) | range 328.36-333.60 | pos -152 stop 331.56 | done today | equity 102217
+2026-12-27 23:45:02 ET  INFO    Status | broker Mon 07:45 20261228 | phase trade | price 330.87 (overnight, spread 0.03%) | range 328.36-333.60 | pos -152 stop 331.56 | done today | equity 101969
+2026-12-27 23:50:33 ET  INFO    === Run finished (position -152). The next run takes over. ===
