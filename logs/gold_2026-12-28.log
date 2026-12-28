@@ -34,3 +34,7 @@
 2026-12-28 10:30:04 ET  INFO    Status | broker Mon 18:30 20261228 | phase trade | price 327.47 (iex, spread 0.78%) | range - | pos 0 | done today | equity 102358
 2026-12-28 10:45:01 ET  INFO    Status | broker Mon 18:45 20261228 | phase trade | price 328.98 (iex, spread 0.03%) | range - | pos 0 | done today | equity 102358
 2026-12-28 11:00:02 ET  INFO    Status | broker Mon 19:00 20261228 | phase trade | price 331.70 (iex, spread 3.32%) | range - | pos 0 | done today | equity 102358
+2026-12-28 11:02:04 ET  INFO    Log uploaded to GitHub.
+2026-12-28 11:15:01 ET  INFO    Status | broker Mon 19:15 20261228 | phase trade | price 331.70 (iex, spread 3.32%) | range - | pos 0 | done today | equity 102358
+2026-12-28 11:30:02 ET  INFO    Status | broker Mon 19:30 20261228 | phase trade | price 331.70 (iex, spread 3.32%) | range - | pos 0 | done today | equity 102358
+2026-12-28 11:30:30 ET  INFO    === Run finished (position 0). The next run takes over. ===
