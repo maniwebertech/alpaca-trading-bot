@@ -30,3 +30,7 @@
 2026-12-28 09:47:50 ET  INFO    STOP HIT: price 331.62 (iex) vs stop 331.56
 2026-12-28 09:47:54 ET  INFO    CLOSED 152 GLD @ 328.38 (stop loss, market)
 2026-12-28 10:00:07 ET  INFO    Status | broker Mon 18:00 20261228 | phase trade | price 328.72 (iex, spread 0.03%) | range - | pos 0 | done today | equity 102358
+2026-12-28 10:15:00 ET  INFO    Status | broker Mon 18:15 20261228 | phase trade | price 329.17 (iex, spread 0.02%) | range - | pos 0 | done today | equity 102358
+2026-12-28 10:30:04 ET  INFO    Status | broker Mon 18:30 20261228 | phase trade | price 327.47 (iex, spread 0.78%) | range - | pos 0 | done today | equity 102358
+2026-12-28 10:45:01 ET  INFO    Status | broker Mon 18:45 20261228 | phase trade | price 328.98 (iex, spread 0.03%) | range - | pos 0 | done today | equity 102358
+2026-12-28 11:00:02 ET  INFO    Status | broker Mon 19:00 20261228 | phase trade | price 331.70 (iex, spread 3.32%) | range - | pos 0 | done today | equity 102358
