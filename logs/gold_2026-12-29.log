@@ -57,3 +57,7 @@
 2026-12-29 13:30:03 ET  INFO    Status | broker Tue 21:30 20261229 | phase closed | price 325.20 (iex, spread 0.02%) | range - | pos 0 | done today | equity 101867
 2026-12-29 13:45:03 ET  INFO    Status | broker Tue 21:45 20261229 | phase closed | price 324.81 (iex, spread 0.02%) | range - | pos 0 | done today | equity 101867
 2026-12-29 14:00:04 ET  INFO    Status | broker Tue 22:00 20261229 | phase closed | price 321.86 (iex, spread 1.83%) | range - | pos 0 | done today | equity 101867
+2026-12-29 14:15:01 ET  INFO    Status | broker Tue 22:15 20261229 | phase closed | price 324.31 (iex, spread 0.19%) | range - | pos 0 | done today | equity 101867
+2026-12-29 14:30:01 ET  INFO    Status | broker Tue 22:30 20261229 | phase closed | price 324.28 (iex, spread 0.02%) | range - | pos 0 | done today | equity 101867
+2026-12-29 14:45:01 ET  INFO    Status | broker Tue 22:45 20261229 | phase closed | price 324.23 (iex, spread 0.01%) | range - | pos 0 | done today | equity 101867
+2026-12-29 15:00:01 ET  INFO    Status | broker Tue 23:00 20261229 | phase closed | price 324.13 (iex, spread 0.10%) | range - | pos 0 | done today | equity 101867
