@@ -43,3 +43,9 @@
 2026-12-29 10:52:45 ET  INFO    Broker day 20261229 | range Mon 16:00-Mon 23:00 ET | trading until Tue 12:00 ET | already traded today
 2026-12-29 10:52:45 ET  INFO    Status | broker Tue 18:52 20261229 | phase trade | price 326.08 (iex, spread 0.01%) | range - | pos 0 | done today | equity 101867
 2026-12-29 11:00:05 ET  INFO    Status | broker Tue 19:00 20261229 | phase trade | price 322.59 (iex, spread 2.28%) | range - | pos 0 | done today | equity 101867
+2026-12-29 11:02:06 ET  WARNING Log upload step git push failed: To https://github.com/maniwebertech/alpaca-trading-bot
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at e3e6b47d66c80676b7458e857ecd5a9e5f928031 but expected 7b9b644216624dc
+2026-12-29 11:15:01 ET  INFO    Status | broker Tue 19:15 20261229 | phase trade | price 330.03 (iex, spread 2.37%) | range - | pos 0 | done today | equity 101867
+2026-12-29 11:30:01 ET  INFO    Status | broker Tue 19:30 20261229 | phase trade | price 325.69 (iex, spread 0.02%) | range - | pos 0 | done today | equity 101867
+2026-12-29 11:45:02 ET  INFO    Status | broker Tue 19:45 20261229 | phase trade | price 322.26 (iex, spread 2.08%) | range - | pos 0 | done today | equity 101867
+2026-12-29 12:00:03 ET  INFO    Status | broker Tue 20:00 20261229 | phase closed | price 325.34 (iex, spread 0.02%) | range - | pos 0 | done today | equity 101867
