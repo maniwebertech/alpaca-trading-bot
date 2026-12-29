@@ -73,3 +73,7 @@
 2026-12-28 22:45:05 ET  INFO    Status | broker Tue 06:45 20261229 | phase range | price 330.62 (overnight, spread 0.03%) | range building 329.10-331.17 (live) | pos 0 | waiting | equity 102358
 2026-12-28 23:00:05 ET  INFO    RANGE 20261229: high 331.17  low 328.76  width 2.41 (0.73%) | long above 331.17 (SL 327.86), short below 328.76 (SL 332.05)
 2026-12-28 23:00:05 ET  INFO    Status | broker Tue 07:00 20261229 | phase trade | price 330.86 (overnight, spread 0.04%) | range 328.76-331.17 | pos 0 | waiting | equity 102358
+2026-12-28 23:02:05 ET  INFO    Log uploaded to GitHub.
+2026-12-28 23:07:47 ET  INFO    BREAKOUT LONG: price 331.21 (bid 331.16 / ask 331.26, overnight) crossed 331.17 | 151 shares, limit 332.25 | planned risk $500 (0.49% of equity 102358)
+2026-12-28 23:07:48 ET  INFO    FILLED LONG 151 GLD @ 331.00 (breakout level 331.17, diff -0.17) | STOP 327.69 | risk $501
+2026-12-28 23:11:25 ET  INFO    === Run finished (position 151). The next run takes over. ===
