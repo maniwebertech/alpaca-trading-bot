@@ -37,3 +37,4 @@
 2026-12-30 09:31:12 ET  WARNING Exit market not filled in 20 s (new, filled 0). Retrying with a new price.
 2026-12-30 09:45:04 ET  INFO    Status | broker Wed 17:45 20261230 | phase trade | price 329.02 (iex, spread 3.11%) | range - | pos 153 stop 322.21 | done today | equity 101739
 2026-12-30 10:00:02 ET  INFO    Status | broker Wed 18:00 20261230 | phase trade | price 329.84 (iex, spread 2.61%) | range - | pos 153 stop 322.21 | done today | equity 101891
+2026-12-30 10:13:23 ET  INFO    === Run finished (position 153). The next run takes over. ===
