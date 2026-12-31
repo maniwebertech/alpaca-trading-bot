@@ -49,3 +49,8 @@
 2026-12-31 10:30:03 ET  INFO    Status | broker Thu 18:30 20261231 | phase trade | price 327.28 (iex, spread 2.47%) | range - | pos 152 stop 324.25 | done today | equity 101551
 2026-12-31 10:45:03 ET  INFO    Status | broker Thu 18:45 20261231 | phase trade | price 325.40 (iex, spread 1.33%) | range - | pos 152 stop 324.25 | done today | equity 101465
 2026-12-31 11:00:02 ET  INFO    Status | broker Thu 19:00 20261231 | phase trade | price 325.15 (iex, spread 1.18%) | range - | pos 152 stop 324.25 | done today | equity 101381
+2026-12-31 11:15:03 ET  INFO    Status | broker Thu 19:15 20261231 | phase trade | price 326.97 (iex, spread 0.02%) | range - | pos 152 stop 324.25 | done today | equity 101380
+2026-12-31 11:30:02 ET  INFO    Status | broker Thu 19:30 20261231 | phase trade | price 325.13 (iex, spread 1.20%) | range - | pos 152 stop 324.25 | done today | equity 101383
+2026-12-31 11:45:02 ET  INFO    Status | broker Thu 19:45 20261231 | phase trade | price 327.45 (iex, spread 0.04%) | range - | pos 152 stop 324.25 | done today | equity 101439
+2026-12-31 12:00:06 ET  INFO    CLOSED 152 GLD @ 327.55 (time exit 20:00 broker time, market)
+2026-12-31 12:00:06 ET  INFO    Status | broker Thu 20:00 20261231 | phase closed | price 325.38 (iex, spread 1.35%) | range - | pos 152 | done today | equity 101463
