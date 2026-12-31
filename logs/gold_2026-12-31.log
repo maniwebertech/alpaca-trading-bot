@@ -35,3 +35,12 @@
 2026-12-31 09:15:02 ET  INFO    Status | broker Thu 17:15 20261231 | phase trade | price 326.77 (delayed_sip-delayed, spread 0.00%) | range - | pos 152 stop 324.25 | done today | equity 101530
 2026-12-31 09:30:01 ET  INFO    Status | broker Thu 17:30 20261231 | phase trade | price 327.92 (iex, spread 0.02%) | range - | pos 152 stop 324.25 | done today | equity 101521
 2026-12-31 09:35:33 ET  INFO    === Run finished (position 152). The next run takes over. ===
+2026-12-31 09:36:21 ET  INFO    Lock taken by 52982955750 (heartbeat every 30 s, takeover after 90 s).
+2026-12-31 09:36:21 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101555 | for 5.83 h ===
+2026-12-31 09:36:21 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2026-12-31 09:36:21 ET  INFO    Prop | phase1 | day start equity 101461 | bot daily stop at 99961 (firm 98461) | bot halts below 92000 (firm 90000) | target 108000
+2026-12-31 09:36:21 ET  INFO    Broker day 20261231 | range Wed 16:00-Wed 23:00 ET | trading until Thu 12:00 ET | already traded today
+2026-12-31 09:36:21 ET  INFO    Open position 152 GLD @ 327.53 found | stop 324.25
+2026-12-31 09:36:21 ET  INFO    Status | broker Thu 17:36 20261231 | phase trade | price 325.79 (iex, spread 1.49%) | range - | pos 152 stop 324.25 | done today | equity 101555
+2026-12-31 09:45:04 ET  INFO    Status | broker Thu 17:45 20261231 | phase trade | price 326.17 (iex, spread 1.74%) | range - | pos 152 stop 324.25 | done today | equity 101564
+2026-12-31 10:00:03 ET  INFO    Status | broker Thu 18:00 20261231 | phase trade | price 328.34 (iex, spread 0.41%) | range - | pos 152 stop 324.25 | done today | equity 101483
