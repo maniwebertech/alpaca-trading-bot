@@ -116,3 +116,9 @@
 2026-12-31 21:30:00 ET  INFO    Status | broker Fri 05:30 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
 2026-12-31 21:45:04 ET  INFO    Status | broker Fri 05:45 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
 2026-12-31 22:00:04 ET  INFO    Status | broker Fri 06:00 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
+2026-12-31 22:02:02 ET  INFO    Log uploaded to GitHub.
+2026-12-31 22:15:01 ET  INFO    Status | broker Fri 06:15 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
+2026-12-31 22:30:00 ET  INFO    Status | broker Fri 06:30 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
+2026-12-31 22:45:00 ET  INFO    Status | broker Fri 06:45 20270101 | phase range | price no data | range - | pos 0 | waiting | equity 101463
+2026-12-31 23:00:01 ET  INFO    Range: waiting for the delayed bars of the last 15 minutes (bot was not watching then).
+2026-12-31 23:00:01 ET  INFO    Status | broker Fri 07:00 20270101 | phase trade | price no data | range - | pos 0 | waiting | equity 101463
