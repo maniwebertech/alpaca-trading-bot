@@ -27,3 +27,7 @@
 2027-01-01 07:30:02 ET  INFO    Status | broker Fri 15:30 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
 2027-01-01 07:45:02 ET  INFO    Status | broker Fri 15:45 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
 2027-01-01 08:00:02 ET  INFO    Status | broker Fri 16:00 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
+2027-01-01 08:15:03 ET  INFO    Status | broker Fri 16:15 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
+2027-01-01 08:30:02 ET  INFO    Status | broker Fri 16:30 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
+2027-01-01 08:45:02 ET  INFO    Status | broker Fri 16:45 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
+2027-01-01 08:57:19 ET  INFO    === Run finished (position 0). The next run takes over. ===
