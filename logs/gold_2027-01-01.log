@@ -1,0 +1,11 @@
+2027-01-01 03:07:27 ET  INFO    Lock taken by 53110913874 (heartbeat every 30 s, takeover after 90 s).
+2027-01-01 03:07:27 ET  INFO    === Gold Breakout bot | GLD | PAPER | ORDERS ON | data free | equity 101463 | for 5.83 h ===
+2027-01-01 03:07:27 ET  INFO    Range 00:00-07:00, close 20:00 broker time (Etc/GMT-3) | SL 1.0% of entry | risk $500 per trade | max leverage 1.9x | shorts on
+2027-01-01 03:07:27 ET  INFO    Prop | phase1 | day start equity 101463 | bot daily stop at 99963 (firm 98463) | bot halts below 92000 (firm 90000) | target 108000
+2027-01-01 03:07:27 ET  INFO    Broker day 20270101 | range Thu 16:00-Thu 23:00 ET | trading until Fri 12:00 ET
+2027-01-01 03:07:27 ET  INFO    RANGE 20270101: high 327.82  low 326.54  width 1.28 (0.39%) | long above 327.82 (SL 324.54), short below 326.54 (SL 329.81)
+2027-01-01 03:07:27 ET  INFO    Status | broker Fri 11:07 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
+2027-01-01 03:15:03 ET  INFO    Status | broker Fri 11:15 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
+2027-01-01 03:30:03 ET  INFO    Status | broker Fri 11:30 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
+2027-01-01 03:45:03 ET  INFO    Status | broker Fri 11:45 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
+2027-01-01 04:00:03 ET  INFO    Status | broker Fri 12:00 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101462
