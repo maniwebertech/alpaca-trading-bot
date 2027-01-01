@@ -143,3 +143,5 @@
 2027-01-01 02:30:01 ET  INFO    Status | broker Fri 10:30 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
 2027-01-01 02:45:00 ET  INFO    Status | broker Fri 10:45 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
 2027-01-01 03:00:00 ET  INFO    Status | broker Fri 11:00 20270101 | phase trade | price no data | range 326.54-327.82 | pos 0 | waiting | equity 101463
+2027-01-01 03:02:02 ET  INFO    Log uploaded to GitHub.
+2027-01-01 03:07:16 ET  INFO    === Run finished (position 0). The next run takes over. ===
