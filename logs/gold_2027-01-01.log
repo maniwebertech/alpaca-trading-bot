@@ -38,3 +38,9 @@
 2027-01-01 14:47:29 ET  INFO    Broker day 20270101 | range Thu 16:00-Thu 23:00 ET | trading until Fri 12:00 ET
 2027-01-01 14:47:29 ET  INFO    Status | broker Fri 22:47 20270101 | phase closed | price no data | range - | pos 0 | waiting | equity 101462
 2027-01-01 15:00:04 ET  INFO    Status | broker Fri 23:00 20270101 | phase closed | price no data | range - | pos 0 | waiting | equity 101462
+2027-01-01 15:15:01 ET  INFO    Status | broker Fri 23:15 20270101 | phase closed | price no data | range - | pos 0 | waiting | equity 101462
+2027-01-01 15:30:02 ET  INFO    Status | broker Fri 23:30 20270101 | phase closed | price no data | range - | pos 0 | waiting | equity 101462
+2027-01-01 15:45:02 ET  INFO    Status | broker Fri 23:45 20270101 | phase closed | price no data | range - | pos 0 | waiting | equity 101462
+2027-01-01 16:00:02 ET  INFO    Prop | phase1 | day start equity 101462 | bot daily stop at 99962 (firm 98462) | bot halts below 92000 (firm 90000) | target 108000
+2027-01-01 16:00:02 ET  INFO    Broker day 20270102 | range Fri 16:00-Fri 23:00 ET | trading until Sat 12:00 ET
+2027-01-01 16:00:02 ET  INFO    Status | broker Sat 00:00 20270102 | phase range | price no data | range - | pos 0 | waiting | equity 101462
