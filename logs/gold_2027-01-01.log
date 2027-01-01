@@ -48,3 +48,5 @@
 2027-01-01 16:30:04 ET  INFO    Status | broker Sat 00:30 20270102 | phase range | price no data | range - | pos 0 | waiting | equity 101462
 2027-01-01 16:45:04 ET  INFO    Status | broker Sat 00:45 20270102 | phase range | price no data | range - | pos 0 | waiting | equity 101462
 2027-01-01 17:00:04 ET  INFO    Weekend: New York closed (Fri 17:00 ET). Bot restarts at the Asian open, Sunday 18:00 ET.
+2027-01-01 17:00:06 ET  INFO    Log uploaded to GitHub.
+2027-01-01 17:00:06 ET  INFO    === Run finished (position 0). The next run takes over. ===
